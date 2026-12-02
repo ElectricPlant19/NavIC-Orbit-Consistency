@@ -1,14 +1,14 @@
 {
   "inputs": {
     "rinex": {
-      "sha256": "fac4160c11c2902f29e68bd778fee512ffec5c79f7a3fbcf84fbe8a8058f4191",
-      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/fac4160c11c2902f29e68bd778fee512ffec5c79f7a3fbcf84fbe8a8058f4191.rnx.gz",
-      "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/333/BRDC00IGS_R_20263330000_01D_MN.rnx.gz",
-      "retrieved_at": "2026-11-30T19:46:00.189249+00:00",
+      "sha256": "7fc09b7ce38e36bd31c94d6cb91d16214bc319fafe64bd9f5c82a9f192e4b429",
+      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/7fc09b7ce38e36bd31c94d6cb91d16214bc319fafe64bd9f5c82a9f192e4b429.rnx.gz",
+      "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/335/BRDM00DLR_S_20263350000_01D_MN.rnx.gz",
+      "retrieved_at": "2026-12-02T03:39:07.475171+00:00",
       "http_status": 200,
-      "http_etag": "\"14ca04-6617a932392d7\"",
-      "server_last_modified": "Mon, 30 Nov 2026 08:55:42 GMT",
-      "first_received_at": "2026-11-30T19:46:00.187742+00:00"
+      "http_etag": "\"146709-6619dd48365c2\"",
+      "server_last_modified": "Wed, 02 Dec 2026 02:59:23 GMT",
+      "first_received_at": "2026-12-02T03:39:07.473903+00:00"
     },
     "gp": [
       {
@@ -26,6 +26,16 @@
         "http_etag": null,
         "server_last_modified": null,
         "first_received_at": "2026-11-30T19:45:55.277906+00:00"
+      },
+      {
+        "sha256": "2e93a08aac92f84b435ccbab6b10e6def83dac68ce76bba6239484aa14a2ff39",
+        "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/2e93a08aac92f84b435ccbab6b10e6def83dac68ce76bba6239484aa14a2ff39.omm.json",
+        "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=irnss&FORMAT=json",
+        "retrieved_at": "2026-12-02T03:39:02.342953+00:00",
+        "http_status": 200,
+        "http_etag": null,
+        "server_last_modified": null,
+        "first_received_at": "2026-12-02T03:39:02.342671+00:00"
       },
       {
         "sha256": "442ac2f5e5c1bb3a02e2e4cc9ab5f326348e40c33348cba97bd3245e45e2c73b",
@@ -87,7 +97,7 @@
       "http_etag": null,
       "server_last_modified": "Thu, 26 Nov 2026 17:38:05 GMT",
       "first_received_at": "2026-11-28T18:30:40.801475+00:00",
-      "validated_at": "2026-11-30T19:46:02.231758+00:00",
+      "validated_at": "2026-12-02T03:39:09.144964+00:00",
       "not_modified": true
     },
     "leaps": {
@@ -99,14 +109,24 @@
       "http_etag": "\"548-655ec8d416c41\"",
       "server_last_modified": "Mon, 06 Jul 2026 07:52:10 GMT",
       "first_received_at": "2026-11-28T18:30:41.060339+00:00",
-      "validated_at": "2026-11-30T19:46:02.867116+00:00",
+      "validated_at": "2026-12-02T03:39:09.637795+00:00",
       "not_modified": true
     },
     "acquisition_attempts": [
       {
-        "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/333/BRDC00IGS_R_20263330000_01D_MN.rnx.gz",
+        "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/335/BRDC00IGS_R_20263350000_01D_MN.rnx.gz",
+        "accepted": false,
+        "error": "404 Client Error: Not Found for url: https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/335/BRDC00IGS_R_20263350000_01D_MN.rnx.gz"
+      },
+      {
+        "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2026/brdc/BRDC00IGS_R_20263350000_01D_MN.rnx.gz",
+        "accepted": false,
+        "error": "Not a gzipped file (b'<!')"
+      },
+      {
+        "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/335/BRDM00DLR_S_20263350000_01D_MN.rnx.gz",
         "accepted": true,
-        "navic_records": 245
+        "navic_records": 120
       }
     ],
     "gps_validation": {
@@ -242,44 +262,72 @@
     "version": 3.04,
     "leap_seconds": 18,
     "time_corrections": {
-      "GPUT": [
-        9.3132257462e-10,
+      "GAGP": [
+        3.376044333e-09,
+        7.105427358e-15,
+        259200,
+        2447
+      ],
+      "GAUT": [
+        2.7939677238e-09,
+        -8.881784197e-16,
+        172800,
+        2447
+      ],
+      "GLGP": [
+        -1.5832483768e-08,
         0.0,
-        147456,
+        259200,
         2447
       ],
       "GLUT": [
         -9.3132257462e-10,
         0.0,
-        0,
-        0
-      ],
-      "GAUT": [
-        1.8626451492e-09,
-        -8.881784197e-16,
-        518400,
-        2446
-      ],
-      "GAGP": [
-        1.3678800315e-09,
-        3.552713679e-15,
-        0,
+        259200,
         2447
       ],
-      "BDUT": [
+      "GPUT": [
+        1.8626451492e-09,
+        2.664535259e-15,
+        405504,
+        2447
+      ],
+      "IRGA": [
+        -1.0331859812e-08,
+        -1.33226763e-15,
+        258000,
+        2447
+      ],
+      "IRGL": [
+        6.1409082264e-09,
+        4.707345624e-14,
+        258000,
+        2447
+      ],
+      "IRGP": [
+        4.714820534e-09,
+        -3.552713679e-15,
+        258000,
+        2447
+      ],
+      "IRUT": [
+        -6.5483618528e-09,
+        -1.776356839e-15,
+        258000,
+        2447
+      ],
+      "QZUT": [
+        3.7252902985e-09,
         0.0,
-        0.0,
-        604385,
-        1090
+        442368,
+        2447
       ]
     },
     "notes": [],
     "satellites_present": [
       "I02",
       "I09",
-      "I10",
-      "I11",
-      "I12"
+      "I10"
     ]
   },
   "sp3": null,
