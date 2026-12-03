@@ -27,10 +27,10 @@
       }
     }
   },
-  "train_start_utc": "2026-12-01T00:00:00.000Z",
-  "train_end_exclusive_utc": "2026-12-01T18:00:00.000Z",
-  "validation_start_utc": "2026-12-01T18:00:00.000Z",
-  "validation_end_exclusive_utc": "2026-12-02T00:00:00.000Z",
+  "train_start_utc": "2026-12-02T00:00:00.000Z",
+  "train_end_exclusive_utc": "2026-12-02T18:00:00.000Z",
+  "validation_start_utc": "2026-12-02T18:00:00.000Z",
+  "validation_end_exclusive_utc": "2026-12-03T00:00:00.000Z",
   "initialization": "broadcast TEME position/velocity from training arc; GP used for catalogue metadata only",
   "satellites": [
     {
@@ -42,17 +42,17 @@
       "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.24153443985551398,
-        "mean_km": 0.22397972719485384,
-        "max_km": 0.5522558960784458,
-        "max_utc": "2026-12-01T17:55:00.000Z"
+        "rms_km": 0.46940461454415444,
+        "mean_km": 0.4302081289602818,
+        "max_km": 1.041844445303026,
+        "max_utc": "2026-12-02T00:00:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 2.1671575157193708,
-        "mean_km": 1.9485601991622425,
-        "max_km": 3.6124171522679913,
-        "max_utc": "2026-12-01T23:55:00.000Z"
+        "rms_km": 1.7423034398843436,
+        "mean_km": 1.6048980356283127,
+        "max_km": 2.968276434528605,
+        "max_utc": "2026-12-02T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -68,18 +68,18 @@
         "success": true,
         "message": "`xtol` termination condition is satisfied.",
         "nfev": 4,
-        "cost_km2": 6.300599648722225,
-        "optimality": 0.7830786256848186,
+        "cost_km2": 23.796794752777398,
+        "optimality": 0.2274033544158273,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.615085764665182,
-        "initial_rms_km": 38.97647369963224,
+        "jacobian_condition": 11.615490116714467,
+        "initial_rms_km": 37.421148326922804,
         "parameters": [
-          -4.101441051675225,
-          0.0008071478401239657,
-          0.0015298096131992512,
-          -0.13913133028406652,
-          -0.21870123142674724,
-          0.0027654988737255285
+          -4.084027158419993,
+          0.0008073143541453917,
+          0.0015257204112471782,
+          -0.13918917476699524,
+          -0.2186458549552683,
+          0.002769303163259755
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -92,8 +92,8 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-01T00:00:00.000Z",
-      "export_roundtrip_max_km": 9.544062502642122e-11
+      "epoch_utc": "2026-12-02T00:00:00.000Z",
+      "export_roundtrip_max_km": 0.0
     },
     {
       "prn": "I09",
@@ -104,17 +104,17 @@
       "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.38186139430034904,
-        "mean_km": 0.34553856253743714,
-        "max_km": 0.7209999633137212,
-        "max_utc": "2026-12-01T17:55:00.000Z"
+        "rms_km": 0.302014147673385,
+        "mean_km": 0.2679712597596002,
+        "max_km": 0.6889875664452381,
+        "max_utc": "2026-12-02T00:00:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 1.7679784922707975,
-        "mean_km": 1.6639390444551359,
-        "max_km": 2.62040512923618,
-        "max_utc": "2026-12-01T23:55:00.000Z"
+        "rms_km": 1.2104562405618053,
+        "mean_km": 1.1005754602658304,
+        "max_km": 2.0968221036067516,
+        "max_utc": "2026-12-02T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -128,20 +128,20 @@
       },
       "optimizer": {
         "success": true,
-        "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+        "message": "`xtol` termination condition is satisfied.",
         "nfev": 4,
-        "cost_km2": 15.748357441356717,
-        "optimality": 0.1621772874702329,
+        "cost_km2": 9.850954902647166,
+        "optimality": 0.6528595508525475,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.596524232499208,
-        "initial_rms_km": 21.545033417856065,
+        "jacobian_condition": 11.596179669246288,
+        "initial_rms_km": 22.54193648130376,
         "parameters": [
-          2.1781584887052206,
-          -0.0005789795783477777,
-          -0.002070790642821537,
-          0.08079695235831706,
-          0.2430416509226288,
-          0.002723356083668599
+          2.195285591666549,
+          -0.0005787190184509569,
+          -0.0020717370780130254,
+          0.08087101901032469,
+          0.24304092793334073,
+          0.002726594240509479
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -154,8 +154,8 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-01T00:00:00.000Z",
-      "export_roundtrip_max_km": 8.524663322637138e-11
+      "epoch_utc": "2026-12-02T00:00:00.000Z",
+      "export_roundtrip_max_km": 8.061222545133328e-11
     },
     {
       "prn": "I10",
@@ -166,17 +166,17 @@
       "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.3664842828393954,
-        "mean_km": 0.335220941419112,
-        "max_km": 0.9949783422638606,
-        "max_utc": "2026-12-01T00:00:00.000Z"
+        "rms_km": 0.5134321774998418,
+        "mean_km": 0.47528130115424505,
+        "max_km": 1.2959459720359048,
+        "max_utc": "2026-12-02T00:00:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 2.4792608201215365,
-        "mean_km": 2.1611162094330947,
-        "max_km": 4.224738515889407,
-        "max_utc": "2026-12-01T23:55:00.000Z"
+        "rms_km": 1.5093152568250574,
+        "mean_km": 1.1880792827014826,
+        "max_km": 3.0261512748280106,
+        "max_utc": "2026-12-02T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -192,18 +192,18 @@
         "success": true,
         "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
         "nfev": 4,
-        "cost_km2": 14.505558793377043,
-        "optimality": 0.04627486056067382,
+        "cost_km2": 28.470160896360742,
+        "optimality": 0.3424119125190253,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.433966443751821,
-        "initial_rms_km": 19.906002188344132,
+        "jacobian_condition": 11.433803138669912,
+        "initial_rms_km": 21.65382959322835,
         "parameters": [
-          -2.8036047828485975,
-          -8.02594895777624e-05,
-          -0.0008983805436201313,
-          -0.008714176209483511,
-          -0.012883769223189703,
-          0.002731062738356544
+          -2.786209870676585,
+          -7.620072647681193e-05,
+          -0.000884536408002902,
+          -0.008716268450054425,
+          -0.012858801158326645,
+          0.002731134991416321
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -216,8 +216,8 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-01T00:00:00.000Z",
-      "export_roundtrip_max_km": 2.6488789224842e-11
+      "epoch_utc": "2026-12-02T00:00:00.000Z",
+      "export_roundtrip_max_km": 0.0
     }
   ],
   "accepted_count": 3,
@@ -230,7 +230,7 @@
     "Published elements reproduce a broadcast trajectory; they are not independent truth or CelesTrak products."
   ],
   "input_hashes": {
-    "rinex": "7fc09b7ce38e36bd31c94d6cb91d16214bc319fafe64bd9f5c82a9f192e4b429",
+    "rinex": "a57b0071cf2201db481188153dcee086f766bee88f02753fc2faeab782a201a6",
     "eop": "341b52348ea8ce02ca137744a7072c60504fc27d69a2a57b02d891daaa8ccfe4",
     "leaps": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
   },

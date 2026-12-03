@@ -1,18 +1,18 @@
 # NavIC orbit consistency assessment
 
-Run `2026-12-01-I-39064e9b00cc` · UTC date 2026-12-01 · schema 1.0.0
+Run `2026-12-02-I-b2ebe71a7532` · UTC date 2026-12-02 · schema 1.0.0
 
 ## Findings
 
 3 satellites present in supported RINEX records; 3 compared.
-Mean satellite RMS: 2.854 km. Worst RMS: I02.
+Mean satellite RMS: 3.449 km. Worst RMS: I02.
 0 satellites require review. Missing/invalid epochs remain gaps and do not enter residual statistics.
 
 | PRN | NORAD | Name | Orbit | Paired/total | RMS km | Mean km | Max km | Time of max UTC | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| I02 | 39635 | IRNSS-1B | IGSO | 1440/1440 | 4.709 | 4.313 | 7.766 | 2026-12-01T23:02:00.000Z | Close |
-| I09 | 43286 | IRNSS-1I | IGSO | 1440/1440 | 2.010 | 1.740 | 3.384 | 2026-12-01T11:45:00.000Z | Close |
-| I10 | 56759 | NVS-01 (IRNSS-1J) | GEO | 1440/1440 | 1.843 | 1.728 | 2.705 | 2026-12-01T04:59:00.000Z | Close |
+| I02 | 39635 | IRNSS-1B | IGSO | 1440/1440 | 6.735 | 5.907 | 10.856 | 2026-12-02T23:59:00.000Z | Close |
+| I09 | 43286 | IRNSS-1I | IGSO | 1440/1440 | 1.722 | 1.538 | 2.854 | 2026-12-02T12:55:00.000Z | Close |
+| I10 | 56759 | NVS-01 (IRNSS-1J) | GEO | 1440/1440 | 1.889 | 1.784 | 2.930 | 2026-12-02T06:49:00.000Z | Close |
 
 ## Experimental broadcast-derived SGP4 generator
 
@@ -20,11 +20,11 @@ Mean satellite RMS: 2.854 km. Worst RMS: I02.
 
 | PRN | Fit RMS km | Held-out RMS km | Held-out max km | Export status | Reason |
 |---|---|---|---|---|---|
-| I02 | 0.2415 | 2.1672 | 3.6124 | Accepted | gates passed |
-| I09 | 0.3819 | 1.7680 | 2.6204 | Accepted | gates passed |
-| I10 | 0.3665 | 2.4793 | 4.2247 | Accepted | gates passed |
+| I02 | 0.4694 | 1.7423 | 2.9683 | Accepted | gates passed |
+| I09 | 0.3020 | 1.2105 | 2.0968 | Accepted | gates passed |
+| I10 | 0.5134 | 1.5093 | 3.0262 | Accepted | gates passed |
 
-Targets are sampled every 300 seconds. Training spans 2026-12-01T00:00:00.000Z through (excluding) 2026-12-01T18:00:00.000Z; held-out validation spans 2026-12-01T18:00:00.000Z through (excluding) 2026-12-02T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
+Targets are sampled every 300 seconds. Training spans 2026-12-02T00:00:00.000Z through (excluding) 2026-12-02T18:00:00.000Z; held-out validation spans 2026-12-02T18:00:00.000Z through (excluding) 2026-12-03T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
 
 The optimizer varies six nonsingular prograde mean-element coordinates (mean longitude, eccentricity vector, inclination vector, log mean motion), evaluated through SGP4/SDP4 with WGS72. Initialization comes from a training-arc broadcast TEME position/velocity; existing GP data supply catalogue identifiers only. This is a numerical mean-element fit, not a direct reuse of osculating Kepler elements. BSTAR and mean-motion derivatives are fixed at zero. Training records with toc after the split are excluded. Invalid broadcast data remain gaps. The fitted elements are frozen before the later arc is evaluated.
 
