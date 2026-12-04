@@ -1,6 +1,6 @@
 # Prospective NavIC SGP4 validation
 
-Updated 2026-12-04T05:56:40.778577Z. 350 immutable issued models across 3 satellites.
+Updated 2026-12-04T14:47:49.765882Z. 356 immutable issued models across 3 satellites.
 
 Broadcast consistency, not absolute accuracy. No prospective scores are backfilled from retrospective experiments. Reference messages must first arrive after issue, have toc after issue and no later than the checked epoch, and cannot be training records. Frozen GP was available at issuance. Latest GP means latest received by each checked epoch; future snapshots are excluded. Statistics pool forecast-epoch pairs. Overlapping forecasts share reference epochs and are not independent observations. Waiting means future messages have not supplied a score yet. Missing references finalize after the configured wait; first scores are immutable. Issue times, model epochs and prediction ages are distinct. Stored OMMs never refit. GEO/IGSO thresholds are provisional. V1 is the six-hour position-fit control. V2 is an experimental latest-message position-and-motion fit; forward targets come only from the already-received message. Dashboard statistics are separated by version. Replay results are not prospective evidence.
 
@@ -10,16 +10,22 @@ Both baseline comparisons use identical matched epochs within each comparison, w
 
 | PRN | Model version | Issued UTC | Status | Reference epochs | Our RMS km | Frozen GP common epochs | Latest GP common epochs |
 |---|---|---|---|---|---|---|---|
-| I10 | v1-position-6h | 2026-12-04T05:56:40.684584Z | Waiting | 0 | — | 0 | 0 |
-| I09 | v1-position-6h | 2026-12-04T05:56:40.606467Z | Waiting | 0 | — | 0 | 0 |
-| I02 | v1-position-6h | 2026-12-04T05:56:40.434048Z | Waiting | 0 | — | 0 | 0 |
-| I02 | v2-message-state | 2026-12-04T05:56:40.544465Z | Waiting | 0 | — | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-03T04:59:32.225164Z | Review | 71 | 12.9345 | 71 | 71 |
-| I10 | v2-message-state | 2026-12-03T04:59:32.321161Z | Review | 71 | 5.8947 | 71 | 71 |
-| I09 | v2-message-state | 2026-12-03T04:59:32.162502Z | Review | 71 | 8.3910 | 71 | 71 |
-| I09 | v1-position-6h | 2026-12-03T04:59:32.075899Z | Tracking | 71 | 3.2943 | 71 | 71 |
-| I02 | v1-position-6h | 2026-12-03T04:59:31.890080Z | Review | 100 | 9.1620 | 100 | 100 |
-| I02 | v2-message-state | 2026-12-03T04:59:32.012612Z | Review | 100 | 18.1827 | 100 | 100 |
+| I10 | v2-message-state | 2026-12-04T14:47:49.662935Z | Waiting | 0 | — | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-04T14:47:49.533666Z | Waiting | 0 | — | 0 | 0 |
+| I09 | v1-position-6h | 2026-12-04T14:47:49.261372Z | Waiting | 0 | — | 0 | 0 |
+| I09 | v2-message-state | 2026-12-04T14:47:49.378408Z | Waiting | 0 | — | 0 | 0 |
+| I02 | v2-message-state | 2026-12-04T14:47:49.165099Z | Waiting | 0 | — | 0 | 0 |
+| I02 | v1-position-6h | 2026-12-04T14:47:48.994475Z | Waiting | 0 | — | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-04T05:56:40.684584Z | Review | 106 | 5.9091 | 106 | 106 |
+| I09 | v1-position-6h | 2026-12-04T05:56:40.606467Z | Tracking | 106 | 1.0404 | 106 | 106 |
+| I02 | v1-position-6h | 2026-12-04T05:56:40.434048Z | Tracking | 105 | 1.4137 | 105 | 105 |
+| I02 | v2-message-state | 2026-12-04T05:56:40.544465Z | Tracking | 105 | 2.7556 | 105 | 105 |
+| I10 | v1-position-6h | 2026-12-03T04:59:32.225164Z | Review | 177 | 16.0463 | 177 | 177 |
+| I10 | v2-message-state | 2026-12-03T04:59:32.321161Z | Review | 177 | 6.8656 | 177 | 177 |
+| I09 | v2-message-state | 2026-12-03T04:59:32.162502Z | Review | 177 | 8.9041 | 177 | 177 |
+| I09 | v1-position-6h | 2026-12-03T04:59:32.075899Z | Tracking | 177 | 3.3661 | 177 | 177 |
+| I02 | v1-position-6h | 2026-12-03T04:59:31.890080Z | Review | 206 | 8.9754 | 206 | 206 |
+| I02 | v2-message-state | 2026-12-03T04:59:32.012612Z | Review | 206 | 18.8583 | 206 | 206 |
 | I10 | v2-message-state | 2026-12-02T05:00:53.205734Z | Review | 133 | 9.6020 | 133 | 133 |
 | I10 | v1-position-6h | 2026-12-02T05:00:53.052955Z | Review | 133 | 12.1770 | 133 | 133 |
 | I09 | v1-position-6h | 2026-12-02T05:00:52.756056Z | Review | 133 | 12.9914 | 133 | 133 |
