@@ -1,36 +1,34 @@
 # NavIC orbit consistency assessment
 
-Run `2026-12-03-I-1818654788ee` · UTC date 2026-12-03 · schema 1.0.0
+Run `2026-12-04-I-193e381c813d` · UTC date 2026-12-04 · schema 1.0.0
 
 ## Findings
 
-6 satellites present in supported RINEX records; 4 compared.
-Mean satellite RMS: 4.267 km. Worst RMS: I12.
-3 satellites require review. Missing/invalid epochs remain gaps and do not enter residual statistics.
+5 satellites present in supported RINEX records; 4 compared.
+Mean satellite RMS: 4.937 km. Worst RMS: I02.
+2 satellites require review. Missing/invalid epochs remain gaps and do not enter residual statistics.
 
 | PRN | NORAD | Name | Orbit | Paired/total | RMS km | Mean km | Max km | Time of max UTC | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| I02 | 39635 | IRNSS-1B | IGSO | 1440/1440 | 6.782 | 6.021 | 10.862 | 2026-12-03T00:09:00.000Z | Close |
-| I06 | unconfirmed | Unconfirmed identity | IGSO | 0/1440 | — | — | — | — | Review |
-| I09 | 43286 | IRNSS-1I | IGSO | 1440/1440 | 1.523 | 1.430 | 2.324 | 2026-12-03T14:10:00.000Z | Close |
-| I10 | 56759 | NVS-01 (IRNSS-1J) | GEO | 1440/1440 | 1.773 | 1.621 | 2.987 | 2026-12-03T08:05:00.000Z | Close |
+| I02 | 39635 | IRNSS-1B | IGSO | 1440/1440 | 8.942 | 8.680 | 12.717 | 2026-12-04T01:39:00.000Z | Review |
+| I09 | 43286 | IRNSS-1I | IGSO | 1440/1440 | 1.406 | 1.318 | 1.982 | 2026-12-04T02:45:00.000Z | Close |
+| I10 | 56759 | NVS-01 (IRNSS-1J) | GEO | 1440/1440 | 1.693 | 1.477 | 2.993 | 2026-12-04T09:04:00.000Z | Close |
 | I11 | 101228 | NVS-03 (IRNSS-1L) | IGSO | 0/1440 | — | — | — | — | Review |
-| I12 | 101228 | NVS-03 (IRNSS-1L) | IGSO | 1440/1440 | 6.989 | 6.599 | 11.108 | 2026-12-03T22:28:00.000Z | Review |
+| I12 | 101228 | NVS-03 (IRNSS-1L) | IGSO | 1440/1440 | 7.708 | 7.047 | 18.075 | 2026-12-04T23:59:00.000Z | Close |
 
 ## Experimental broadcast-derived SGP4 generator
 
-**4 accepted models; 2 rejected.** This independently generated NAVIC-BROADCAST-FIT product is not CelesTrak SupGP. It fits a model to broadcast trajectories; the broadcast-vs-CelesTrak comparison above remains separate.
+**3 accepted models; 2 rejected.** This independently generated NAVIC-BROADCAST-FIT product is not CelesTrak SupGP. It fits a model to broadcast trajectories; the broadcast-vs-CelesTrak comparison above remains separate.
 
 | PRN | Fit RMS km | Held-out RMS km | Held-out max km | Export status | Reason |
 |---|---|---|---|---|---|
-| I02 | 0.6881 | 1.5270 | 1.9141 | Accepted | gates passed |
-| I06 | — | — | — | Rejected | identity_geometry_unconfirmed, insufficient_fit_coverage, insufficient_holdout_coverage |
-| I09 | 0.3403 | 0.8692 | 1.1577 | Accepted | gates passed |
-| I10 | 0.6482 | 0.8126 | 1.3878 | Accepted | gates passed |
+| I02 | 0.8402 | 2.0238 | 2.2920 | Accepted | gates passed |
+| I09 | 0.4237 | 1.6556 | 1.9152 | Accepted | gates passed |
+| I10 | 0.7364 | 1.5835 | 1.7841 | Accepted | gates passed |
 | I11 | — | — | — | Rejected | identity_geometry_unconfirmed, insufficient_fit_coverage, insufficient_holdout_coverage |
-| I12 | 0.6442 | 2.4236 | 2.8634 | Accepted | gates passed |
+| I12 | 1.0245 | 3.6582 | 7.0187 | Rejected | fit_rms_gate |
 
-Targets are sampled every 300 seconds. Training spans 2026-12-03T00:00:00.000Z through (excluding) 2026-12-03T18:00:00.000Z; held-out validation spans 2026-12-03T18:00:00.000Z through (excluding) 2026-12-04T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
+Targets are sampled every 300 seconds. Training spans 2026-12-04T00:00:00.000Z through (excluding) 2026-12-04T18:00:00.000Z; held-out validation spans 2026-12-04T18:00:00.000Z through (excluding) 2026-12-05T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
 
 The optimizer varies six nonsingular prograde mean-element coordinates (mean longitude, eccentricity vector, inclination vector, log mean motion), evaluated through SGP4/SDP4 with WGS72. Initialization comes from a training-arc broadcast TEME position/velocity; existing GP data supply catalogue identifiers only. This is a numerical mean-element fit, not a direct reuse of osculating Kepler elements. BSTAR and mean-motion derivatives are fixed at zero. Training records with toc after the split are excluded. Invalid broadcast data remain gaps. The fitted elements are frozen before the later arc is evaluated.
 
