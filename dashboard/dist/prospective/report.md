@@ -1,6 +1,6 @@
 # Prospective NavIC SGP4 validation
 
-Updated 2026-12-07T11:30:52.985542Z. 399 immutable issued models across 3 satellites.
+Updated 2026-12-08T00:48:08.393854Z. 401 immutable issued models across 3 satellites.
 
 Broadcast consistency, not absolute accuracy. No prospective scores are backfilled from retrospective experiments. Reference messages must first arrive after issue, have toc after issue and no later than the checked epoch, and cannot be training records. Frozen GP was available at issuance. Latest GP means latest received by each checked epoch; future snapshots are excluded. Statistics pool forecast-epoch pairs. Overlapping forecasts share reference epochs and are not independent observations. Waiting means future messages have not supplied a score yet. Missing references finalize after the configured wait; first scores are immutable. Issue times, model epochs and prediction ages are distinct. Stored OMMs never refit. GEO/IGSO thresholds are provisional. V1 is the six-hour position-fit control. V2 is an experimental latest-message position-and-motion fit; forward targets come only from the already-received message. Dashboard statistics are separated by version. Replay results are not prospective evidence.
 
@@ -10,39 +10,41 @@ Both baseline comparisons use identical matched epochs within each comparison, w
 
 | PRN | Model version | Issued UTC | Status | Reference epochs | Our RMS km | Frozen GP common epochs | Latest GP common epochs |
 |---|---|---|---|---|---|---|---|
-| I10 | v1-position-6h | 2026-12-07T11:30:52.890469Z | Waiting | 0 | — | 0 | 0 |
-| I09 | v1-position-6h | 2026-12-07T11:30:52.748767Z | Waiting | 0 | — | 0 | 0 |
+| I10 | v2-message-state | 2026-12-08T00:48:08.360212Z | Waiting | 0 | — | 0 | 0 |
+| I09 | v2-message-state | 2026-12-08T00:48:08.286433Z | Waiting | 0 | — | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-07T11:30:52.890469Z | Review | 10 | 5.3000 | 10 | 10 |
+| I09 | v1-position-6h | 2026-12-07T11:30:52.748767Z | Review | 10 | 18.6482 | 10 | 10 |
 | I02 | v1-position-6h | 2026-12-07T11:30:52.385131Z | Waiting | 0 | — | 0 | 0 |
 | I02 | v2-message-state | 2026-12-07T11:30:52.641058Z | Waiting | 0 | — | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-07T02:05:22.190889Z | Tracking | 67 | 1.5774 | 67 | 67 |
-| I09 | v1-position-6h | 2026-12-07T02:05:22.088687Z | Tracking | 91 | 6.1598 | 91 | 91 |
-| I02 | v2-message-state | 2026-12-07T02:05:22.008617Z | Tracking | 110 | 0.9945 | 0 | 0 |
-| I02 | v1-position-6h | 2026-12-07T02:05:21.788918Z | Tracking | 110 | 3.7885 | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-06T20:28:27.396854Z | Review | 114 | 7.4898 | 114 | 114 |
-| I09 | v2-message-state | 2026-12-06T20:28:27.335718Z | Tracking | 162 | 7.9313 | 162 | 162 |
-| I09 | v1-position-6h | 2026-12-06T20:28:27.242274Z | Tracking | 162 | 3.8967 | 162 | 162 |
-| I02 | v2-message-state | 2026-12-06T20:28:27.165655Z | Review | 161 | 10.5657 | 0 | 0 |
-| I02 | v1-position-6h | 2026-12-06T20:28:26.979870Z | Review | 161 | 12.3039 | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-06T11:50:45.404405Z | Tracking | 163 | 2.2073 | 163 | 163 |
-| I09 | v1-position-6h | 2026-12-06T11:50:45.301358Z | Review | 283 | 10.9798 | 283 | 283 |
-| I02 | v1-position-6h | 2026-12-06T11:50:45.035109Z | Review | 282 | 10.9978 | 0 | 0 |
-| I02 | v2-message-state | 2026-12-06T11:50:45.222774Z | Tracking | 282 | 2.1323 | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-06T02:46:08.398812Z | Review | 258 | 13.7731 | 258 | 258 |
-| I10 | v2-message-state | 2026-12-06T02:46:08.501830Z | Review | 258 | 16.9244 | 258 | 258 |
-| I09 | v1-position-6h | 2026-12-06T02:46:08.250092Z | Tracking | 378 | 2.4231 | 378 | 378 |
-| I09 | v2-message-state | 2026-12-06T02:46:08.341057Z | Tracking | 378 | 2.2660 | 378 | 378 |
-| I02 | v1-position-6h | 2026-12-06T02:46:08.026538Z | Tracking | 392 | 2.2338 | 0 | 0 |
-| I02 | v2-message-state | 2026-12-06T02:46:08.178311Z | Review | 392 | 9.7741 | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-05T21:31:18.401731Z | Tracking | 330 | 2.5956 | 330 | 330 |
-| I09 | v1-position-6h | 2026-12-05T21:31:18.240471Z | Review | 450 | 12.8041 | 450 | 450 |
-| I02 | v2-message-state | 2026-12-05T21:31:18.119413Z | Review | 446 | 13.0283 | 0 | 0 |
-| I02 | v1-position-6h | 2026-12-05T21:31:17.815259Z | Review | 446 | 25.3053 | 0 | 0 |
-| I10 | v1-position-6h | 2026-12-05T13:18:06.298246Z | Review | 426 | 11.9653 | 426 | 426 |
-| I10 | v2-message-state | 2026-12-05T13:18:06.442248Z | Review | 426 | 24.4951 | 426 | 426 |
-| I09 | v2-message-state | 2026-12-05T13:18:06.194374Z | Tracking | 546 | 4.0042 | 546 | 546 |
-| I09 | v1-position-6h | 2026-12-05T13:18:06.058052Z | Tracking | 546 | 5.1949 | 546 | 546 |
-| I02 | v2-message-state | 2026-12-05T13:18:05.958671Z | Review | 554 | 8.0884 | 0 | 0 |
-| I02 | v1-position-6h | 2026-12-05T13:18:05.709627Z | Tracking | 554 | 5.1815 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-07T02:05:22.190889Z | Tracking | 82 | 3.2892 | 82 | 82 |
+| I09 | v1-position-6h | 2026-12-07T02:05:22.088687Z | Tracking | 106 | 6.6115 | 106 | 106 |
+| I02 | v2-message-state | 2026-12-07T02:05:22.008617Z | Tracking | 128 | 1.1986 | 0 | 0 |
+| I02 | v1-position-6h | 2026-12-07T02:05:21.788918Z | Tracking | 128 | 3.7837 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-06T20:28:27.396854Z | Review | 129 | 7.8705 | 129 | 129 |
+| I09 | v2-message-state | 2026-12-06T20:28:27.335718Z | Review | 177 | 9.1984 | 177 | 177 |
+| I09 | v1-position-6h | 2026-12-06T20:28:27.242274Z | Tracking | 177 | 4.6218 | 177 | 177 |
+| I02 | v2-message-state | 2026-12-06T20:28:27.165655Z | Review | 180 | 11.7035 | 0 | 0 |
+| I02 | v1-position-6h | 2026-12-06T20:28:26.979870Z | Review | 180 | 13.6642 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-06T11:50:45.404405Z | Tracking | 178 | 2.2532 | 178 | 178 |
+| I09 | v1-position-6h | 2026-12-06T11:50:45.301358Z | Review | 298 | 12.0543 | 298 | 298 |
+| I02 | v1-position-6h | 2026-12-06T11:50:45.035109Z | Review | 300 | 11.1166 | 0 | 0 |
+| I02 | v2-message-state | 2026-12-06T11:50:45.222774Z | Tracking | 300 | 2.1660 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-06T02:46:08.398812Z | Review | 274 | 15.1652 | 274 | 274 |
+| I10 | v2-message-state | 2026-12-06T02:46:08.501830Z | Review | 274 | 18.6005 | 274 | 274 |
+| I09 | v1-position-6h | 2026-12-06T02:46:08.250092Z | Tracking | 394 | 2.4482 | 394 | 394 |
+| I09 | v2-message-state | 2026-12-06T02:46:08.341057Z | Tracking | 394 | 2.2526 | 394 | 394 |
+| I02 | v1-position-6h | 2026-12-06T02:46:08.026538Z | Tracking | 411 | 2.2377 | 0 | 0 |
+| I02 | v2-message-state | 2026-12-06T02:46:08.178311Z | Review | 411 | 9.9479 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-05T21:31:18.401731Z | Review | 336 | 2.5814 | 336 | 336 |
+| I09 | v1-position-6h | 2026-12-05T21:31:18.240471Z | Review | 456 | 13.0503 | 456 | 456 |
+| I02 | v2-message-state | 2026-12-05T21:31:18.119413Z | Review | 465 | 13.6140 | 0 | 0 |
+| I02 | v1-position-6h | 2026-12-05T21:31:17.815259Z | Review | 465 | 26.5051 | 0 | 0 |
+| I10 | v1-position-6h | 2026-12-05T13:18:06.298246Z | Review | 432 | 12.1476 | 432 | 432 |
+| I10 | v2-message-state | 2026-12-05T13:18:06.442248Z | Review | 432 | 24.8709 | 432 | 432 |
+| I09 | v2-message-state | 2026-12-05T13:18:06.194374Z | Complete | 552 | 4.0142 | 552 | 552 |
+| I09 | v1-position-6h | 2026-12-05T13:18:06.058052Z | Complete | 552 | 5.2067 | 552 | 552 |
+| I02 | v2-message-state | 2026-12-05T13:18:05.958671Z | Review | 573 | 8.5059 | 0 | 0 |
+| I02 | v1-position-6h | 2026-12-05T13:18:05.709627Z | Complete | 573 | 5.2273 | 0 | 0 |
 | I10 | v1-position-6h | 2026-12-05T03:50:43.169841Z | Review | 480 | 25.7544 | 480 | 480 |
 | I09 | v1-position-6h | 2026-12-05T03:50:42.997119Z | Complete | 575 | 4.9696 | 575 | 575 |
 | I02 | v1-position-6h | 2026-12-05T03:50:42.825785Z | Complete | 574 | 3.6782 | 0 | 0 |
