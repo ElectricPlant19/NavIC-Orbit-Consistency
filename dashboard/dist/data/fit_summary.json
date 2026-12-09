@@ -27,10 +27,10 @@
       }
     }
   },
-  "train_start_utc": "2026-12-07T00:00:00.000Z",
-  "train_end_exclusive_utc": "2026-12-07T18:00:00.000Z",
-  "validation_start_utc": "2026-12-07T18:00:00.000Z",
-  "validation_end_exclusive_utc": "2026-12-08T00:00:00.000Z",
+  "train_start_utc": "2026-12-08T00:00:00.000Z",
+  "train_end_exclusive_utc": "2026-12-08T18:00:00.000Z",
+  "validation_start_utc": "2026-12-08T18:00:00.000Z",
+  "validation_end_exclusive_utc": "2026-12-09T00:00:00.000Z",
   "initialization": "broadcast TEME position/velocity from training arc; GP used for catalogue metadata only",
   "satellites": [
     {
@@ -60,21 +60,23 @@
       "norad_id": 43286,
       "name": "IRNSS-1I",
       "orbit_class": "IGSO",
-      "status": "Accepted",
-      "reasons": [],
+      "status": "Rejected",
+      "reasons": [
+        "holdout_rms_gate"
+      ],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.5506765116263971,
-        "mean_km": 0.5114443777449446,
-        "max_km": 1.4869043471783774,
-        "max_utc": "2026-12-07T17:55:00.000Z"
+        "rms_km": 0.5677128658889891,
+        "mean_km": 0.5319486234473794,
+        "max_km": 1.3874326064522333,
+        "max_utc": "2026-12-08T17:55:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 4.712950072773869,
-        "mean_km": 4.415408523728682,
-        "max_km": 6.773178405919813,
-        "max_utc": "2026-12-07T23:55:00.000Z"
+        "rms_km": 5.148378268016491,
+        "mean_km": 4.749647094467339,
+        "max_km": 7.809930967311501,
+        "max_utc": "2026-12-08T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -88,20 +90,20 @@
       },
       "optimizer": {
         "success": true,
-        "message": "`xtol` termination condition is satisfied.",
+        "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
         "nfev": 4,
-        "cost_km2": 32.75041900935789,
-        "optimality": 1.3107837760028902,
+        "cost_km2": 34.80817299435604,
+        "optimality": 0.3021205530908951,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.594113312385652,
-        "initial_rms_km": 27.918153665164176,
+        "jacobian_condition": 11.59361715546375,
+        "initial_rms_km": 27.51812885238147,
         "parameters": [
-          -4.001775635106806,
-          -0.0005517823139366367,
-          -0.0021182899837248856,
-          0.08122683247806858,
-          0.24303096773519067,
-          0.002717469525627083
+          -3.9844691794591736,
+          -0.0005442570724798596,
+          -0.002123041525539829,
+          0.08129728352223703,
+          0.24302764460203222,
+          0.002715695418808877
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -114,8 +116,8 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-07T00:00:00.000Z",
-      "export_roundtrip_max_km": 7.989071038900056e-11
+      "epoch_utc": "2026-12-08T00:00:00.000Z",
+      "export_roundtrip_max_km": 0.0
     },
     {
       "prn": "I10",
@@ -126,17 +128,106 @@
       "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.754069476009064,
-        "mean_km": 0.6974740713194755,
-        "max_km": 1.561133215202068,
-        "max_utc": "2026-12-07T17:55:00.000Z"
+        "rms_km": 0.7365344019627962,
+        "mean_km": 0.6828618318362291,
+        "max_km": 1.408557921233093,
+        "max_utc": "2026-12-08T17:55:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 3.7975822535266333,
-        "mean_km": 3.5956318656047532,
-        "max_km": 5.381735773512842,
-        "max_utc": "2026-12-07T23:55:00.000Z"
+        "rms_km": 3.7466767042131845,
+        "mean_km": 3.4973033823373036,
+        "max_km": 5.658243042647306,
+        "max_utc": "2026-12-08T23:55:00.000Z"
+      },
+      "fit_coverage_percent": 100.0,
+      "holdout_coverage_percent": 100.0,
+      "fit_epochs": 216,
+      "holdout_epochs": 72,
+      "input_gap_flags": {},
+      "thresholds": {
+        "fit_rms_km": 1,
+        "validation_rms_km": 5,
+        "validation_max_km": 10
+      },
+      "optimizer": {
+        "success": true,
+        "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+        "nfev": 4,
+        "cost_km2": 58.58815592966693,
+        "optimality": 0.399818032456396,
+        "jacobian_rank": 6,
+        "jacobian_condition": 11.432912460210117,
+        "initial_rms_km": 22.07184033727845,
+        "parameters": [
+          -2.6823681946116706,
+          -9.535849661708887e-05,
+          -0.0008538549784629464,
+          -0.008733649775373335,
+          -0.012714397071577403,
+          0.0027369599801345635
+        ],
+        "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
+        "bstar_fixed": 0,
+        "mean_motion_derivatives_fixed": [
+          0,
+          0
+        ],
+        "sgp4_branch": "d",
+        "velocity_scale_seconds": 0,
+        "weighted_position_fit": false,
+        "residual_components": 648
+      },
+      "epoch_utc": "2026-12-08T00:00:00.000Z",
+      "export_roundtrip_max_km": 0.0
+    },
+    {
+      "prn": "I11",
+      "norad_id": 101228,
+      "name": "NVS-03 (IRNSS-1L)",
+      "orbit_class": "IGSO",
+      "status": "Rejected",
+      "reasons": [
+        "identity_geometry_unconfirmed",
+        "insufficient_fit_coverage",
+        "insufficient_holdout_coverage"
+      ],
+      "fit": null,
+      "holdout": null,
+      "fit_coverage_percent": 16.666666666666664,
+      "holdout_coverage_percent": 0.0,
+      "fit_epochs": 36,
+      "holdout_epochs": 0,
+      "input_gap_flags": {
+        "broadcast_gap": 159,
+        "broadcast_ura_unavailable": 93
+      },
+      "thresholds": {
+        "fit_rms_km": 1,
+        "validation_rms_km": 5,
+        "validation_max_km": 10
+      }
+    },
+    {
+      "prn": "I12",
+      "norad_id": 101228,
+      "name": "NVS-03 (IRNSS-1L)",
+      "orbit_class": "IGSO",
+      "status": "Accepted",
+      "reasons": [],
+      "fit": {
+        "epochs": 216,
+        "rms_km": 0.8204640174344969,
+        "mean_km": 0.7395284957695849,
+        "max_km": 1.616823330504843,
+        "max_utc": "2026-12-08T00:00:00.000Z"
+      },
+      "holdout": {
+        "epochs": 72,
+        "rms_km": 3.3140202148252187,
+        "mean_km": 3.0902071197830936,
+        "max_km": 5.126556333837183,
+        "max_utc": "2026-12-08T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -152,18 +243,18 @@
         "success": true,
         "message": "`xtol` termination condition is satisfied.",
         "nfev": 4,
-        "cost_km2": 61.411043662047106,
-        "optimality": 1.2577224314073554,
+        "cost_km2": 72.70141002171347,
+        "optimality": 1.03528683439496,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.432879647767818,
-        "initial_rms_km": 23.216413318882346,
+        "jacobian_condition": 11.630297287061317,
+        "initial_rms_km": 43.88001678805574,
         "parameters": [
-          -2.6996157199252093,
-          -9.594788792905435e-05,
-          -0.0008506165547583384,
-          -0.00873039721989817,
-          -0.012737670540190765,
-          0.002739508452289617
+          -2.992641146162198,
+          0.0002810868953334394,
+          0.0017656719986342121,
+          -0.0758782213478574,
+          -0.25588452639763554,
+          0.0027845936128275016
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -176,12 +267,12 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-07T00:00:00.000Z",
-      "export_roundtrip_max_km": 8.860486946285215e-11
+      "epoch_utc": "2026-12-08T00:00:00.000Z",
+      "export_roundtrip_max_km": 8.003553375601768e-11
     }
   ],
   "accepted_count": 2,
-  "rejected_count": 1,
+  "rejected_count": 3,
   "limitations": [
     "Experimental engineering thresholds are not calibrated accuracy limits.",
     "Holdout epochs are later and excluded from the optimization; both arcs still share broadcast system/model biases.",
@@ -190,7 +281,7 @@
     "Published elements reproduce a broadcast trajectory; they are not independent truth or CelesTrak products."
   ],
   "input_hashes": {
-    "rinex": "5491263eac47e5c5706803b20b2117a8ab725a9d65fac3ad61b5fede14535486",
+    "rinex": "70da4236e240465498816dfa4224647d574a6b96146f9e92bb89188ac54ac976",
     "eop": "e39100e6c73bfac1c56ec81cf08152f39bad973947b320a21edaa6ae38a7c4cb",
     "leaps": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
   },
