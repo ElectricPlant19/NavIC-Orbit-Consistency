@@ -287,25 +287,27 @@
     "name": "IRNSS-1B",
     "issued_at": "2026-12-22T16:44:07.170035Z",
     "model_epoch_utc": "2026-12-22T16:44:06.833217Z",
-    "status": "Tracking",
-    "reasons": [],
-    "expected_due_epochs": 114,
-    "pending_epochs": 7,
-    "reference_coverage_percent": 67.54385964912281,
-    "recorded_epochs": 107,
-    "reference_epochs": 77,
+    "status": "Review",
+    "reasons": [
+      "provisional_rms_threshold"
+    ],
+    "expected_due_epochs": 196,
+    "pending_epochs": 0,
+    "reference_coverage_percent": 81.12244897959184,
+    "recorded_epochs": 196,
+    "reference_epochs": 159,
     "ours": {
-      "epochs": 77,
-      "rms_km": 6.547729722847637,
-      "mean_km": 5.301732045650387,
-      "p50_km": 4.8592869519402395,
-      "p95_km": 11.101675027026097,
-      "max_km": 11.548760881801773,
-      "max_utc": "2026-12-23T02:14:07.170035Z",
+      "epochs": 159,
+      "rms_km": 10.386084494616304,
+      "mean_km": 9.263369237938484,
+      "p50_km": 11.87429082610893,
+      "p95_km": 13.640443650601991,
+      "max_km": 13.666615701736,
+      "max_utc": "2026-12-23T05:24:07.170035Z",
       "rtn_rms_km": [
-        2.93227025952678,
-        5.840445578029601,
-        0.4046617088774696
+        2.2606970750552686,
+        10.1313015852617,
+        0.34165487354864854
       ]
     },
     "frozen_pair": {
@@ -428,20 +430,20 @@
       {
         "start_hours": 6,
         "end_hours": 12,
-        "recorded_epochs": 35,
-        "reference_epochs": 33,
+        "recorded_epochs": 72,
+        "reference_epochs": 63,
         "ours": {
-          "epochs": 33,
-          "rms_km": 9.386624565076739,
-          "mean_km": 9.240590840265067,
-          "p50_km": 9.462090722164426,
-          "p95_km": 11.364622671809956,
-          "max_km": 11.548760881801773,
-          "max_utc": "2026-12-23T02:14:07.170035Z",
+          "epochs": 63,
+          "rms_km": 11.171213374115068,
+          "mean_km": 10.953495059640304,
+          "p50_km": 11.434616576814616,
+          "p95_km": 13.513710361897914,
+          "max_km": 13.592019951048469,
+          "max_utc": "2026-12-23T04:44:07.170035Z",
           "rtn_rms_km": [
-            3.6458863615273542,
-            8.634504713566807,
-            0.511431047086027
+            2.9951998190642306,
+            10.7532088300828,
+            0.4396432081976188
           ]
         },
         "frozen_pair": {
@@ -462,9 +464,22 @@
       {
         "start_hours": 12,
         "end_hours": 24,
-        "recorded_epochs": 0,
-        "reference_epochs": 0,
-        "ours": null,
+        "recorded_epochs": 52,
+        "reference_epochs": 52,
+        "ours": {
+          "epochs": 52,
+          "rms_km": 13.079406762490345,
+          "mean_km": 13.067531736318209,
+          "p50_km": 13.223731470706372,
+          "p95_km": 13.663505984127246,
+          "max_km": 13.666615701736,
+          "max_utc": "2026-12-23T05:24:07.170035Z",
+          "rtn_rms_km": [
+            0.679542655538681,
+            13.059971082442434,
+            0.21507757611842407
+          ]
+        },
         "frozen_pair": {
           "common_epochs": 0,
           "ours": null,
@@ -2240,6 +2255,97 @@
     },
     {
       "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 6.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 6.58342689388889,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 6.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 6.666760227222223,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 6.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 6.750093560555556,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 6.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 6.83342689388889,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 6.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 6.916760227222222,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 7.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 7.000093560555555,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "later_reference_missing",
+        "broadcast_gap"
+      ],
+      "forecast_age_hours": 7.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 7.083426893888891,
+      "ours": null,
+      "reference": null,
+      "utc": "2026-12-22T23:49:07.170035Z"
+    },
+    {
+      "flags": [
         "frozen_gp_missing",
         "latest_gp_missing"
       ],
@@ -3057,6 +3163,2329 @@
         "ura_m": 2.0
       },
       "utc": "2026-12-23T02:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 9.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 9.58342689388889,
+      "ours": {
+        "along_km": 11.266775437649953,
+        "cross_km": -0.4581964523446462,
+        "radial_km": -2.972428399031252,
+        "separation_km": 11.661282233902968
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 169,
+        "record_id": "8e9846ac30b374f539101c3fad4b29870000b92d64b726c9102fa4781d38b833",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:05:18.000000Z",
+        "toe_age_seconds": 829.170035000008,
+        "toe_utc": "2026-12-23T02:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 9.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 9.666760227222223,
+      "ours": {
+        "along_km": 11.39371440215589,
+        "cross_km": -0.45285520014213787,
+        "radial_km": -2.911017062114105,
+        "separation_km": 11.768424960295654
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 170,
+        "record_id": "41a725e2e6d618134d5da0070abfd2bbe70e53d93691e4f9745614691d954929",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000357,
+        "toe_utc": "2026-12-23T02:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 9.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 9.750093560555557,
+      "ours": {
+        "along_km": 11.519132830468166,
+        "cross_km": -0.446470204011283,
+        "radial_km": -2.847635126552435,
+        "separation_km": 11.87429082610893
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 170,
+        "record_id": "41a725e2e6d618134d5da0070abfd2bbe70e53d93691e4f9745614691d954929",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000025,
+        "toe_utc": "2026-12-23T02:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 9.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 9.83342689388889,
+      "ours": {
+        "along_km": 11.64130031209113,
+        "cross_km": -0.43984840585832213,
+        "radial_km": -2.782952162717543,
+        "separation_km": 11.977402152236658
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 170,
+        "record_id": "41a725e2e6d618134d5da0070abfd2bbe70e53d93691e4f9745614691d954929",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000015,
+        "toe_utc": "2026-12-23T02:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 9.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 9.916760227222223,
+      "ours": {
+        "along_km": 11.762334833075267,
+        "cross_km": -0.43096905950074393,
+        "radial_km": -2.715805373271765,
+        "separation_km": 12.07948069583765
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 171,
+        "record_id": "3cc8f2aead0ad509bcceb1abfe4487c78a55145ac04194faf85af6edcaf4068d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:35:42.000000Z",
+        "toe_age_seconds": 205.1700350000017,
+        "toe_utc": "2026-12-23T02:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.000093560555559,
+      "ours": {
+        "along_km": 11.87804905715646,
+        "cross_km": -0.4236788734876857,
+        "radial_km": -2.648521289494584,
+        "separation_km": 12.177118633443682
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 171,
+        "record_id": "3cc8f2aead0ad509bcceb1abfe4487c78a55145ac04194faf85af6edcaf4068d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:35:42.000000Z",
+        "toe_age_seconds": 505.1700350000102,
+        "toe_utc": "2026-12-23T02:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.083426893888888,
+      "ours": {
+        "along_km": 11.990324452731803,
+        "cross_km": -0.4161644054766921,
+        "radial_km": -2.5801420019654997,
+        "separation_km": 12.271846073206369
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 171,
+        "record_id": "3cc8f2aead0ad509bcceb1abfe4487c78a55145ac04194faf85af6edcaf4068d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:35:42.000000Z",
+        "toe_age_seconds": 805.1700349999995,
+        "toe_utc": "2026-12-23T02:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 10.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.166760227222223,
+      "ours": {
+        "along_km": 12.099004932547528,
+        "cross_km": -0.4077097199602108,
+        "radial_km": -2.510902609905515,
+        "separation_km": 12.363526175407637
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 172,
+        "record_id": "7fbf6dff2edc77533a5fb34348196d39cc3d814b6e277c53a2b1b238a85cd267",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:50:06.000000Z",
+        "toe_age_seconds": 241.17003500000732,
+        "toe_utc": "2026-12-23T02:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.250093560555554,
+      "ours": {
+        "along_km": 12.20422942589175,
+        "cross_km": -0.39967715711249696,
+        "radial_km": -2.440662437454667,
+        "separation_km": 12.452300624516011
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 172,
+        "record_id": "7fbf6dff2edc77533a5fb34348196d39cc3d814b6e277c53a2b1b238a85cd267",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:50:06.000000Z",
+        "toe_age_seconds": 541.1700349999967,
+        "toe_utc": "2026-12-23T02:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T02:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.33342689388889,
+      "ours": {
+        "along_km": 12.30587633964847,
+        "cross_km": -0.39143392904786195,
+        "radial_km": -2.3695557089397234,
+        "separation_km": 12.538046389501783
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 172,
+        "record_id": "7fbf6dff2edc77533a5fb34348196d39cc3d814b6e277c53a2b1b238a85cd267",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T02:50:06.000000Z",
+        "toe_age_seconds": 841.1700350000052,
+        "toe_utc": "2026-12-23T02:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 10.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.416760227222223,
+      "ours": {
+        "along_km": 12.405039896316213,
+        "cross_km": -0.3824350037404319,
+        "radial_km": -2.297526920283751,
+        "separation_km": 12.621802617324969
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 173,
+        "record_id": "4acabe82b27a2f1baeb6d171d7291cc849f373712c5f100542c5e5478a22b490",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:05:18.000000Z",
+        "toe_age_seconds": 229.17003500000544,
+        "toe_utc": "2026-12-23T03:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.500093560555557,
+      "ours": {
+        "along_km": 12.499825435974065,
+        "cross_km": -0.3735614210787908,
+        "radial_km": -2.2250680817521307,
+        "separation_km": 12.701815304655268
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 173,
+        "record_id": "4acabe82b27a2f1baeb6d171d7291cc849f373712c5f100542c5e5478a22b490",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000044,
+        "toe_utc": "2026-12-23T03:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.58342689388889,
+      "ours": {
+        "along_km": 12.590933774436614,
+        "cross_km": -0.36449134348428164,
+        "radial_km": -2.151961870212369,
+        "separation_km": 12.77870913443809
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 173,
+        "record_id": "4acabe82b27a2f1baeb6d171d7291cc849f373712c5f100542c5e5478a22b490",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:05:18.000000Z",
+        "toe_age_seconds": 829.1700350000033,
+        "toe_utc": "2026-12-23T03:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 10.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.666760227222223,
+      "ours": {
+        "along_km": 12.677087696693583,
+        "cross_km": -0.3508257181099905,
+        "radial_km": -2.0812223938442704,
+        "separation_km": 12.851580362227288
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 174,
+        "record_id": "8e4772e66be3edb6b5fa4967397d9acc55fdbfd4bd8e42fe5ff28936df62e19b",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:20:30.000000Z",
+        "toe_age_seconds": 217.17003499999876,
+        "toe_utc": "2026-12-23T03:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.750093560555559,
+      "ours": {
+        "along_km": 12.76047614363261,
+        "cross_km": -0.34160047666046506,
+        "radial_km": -2.0069367756371754,
+        "separation_km": 12.92185116456913
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 174,
+        "record_id": "8e4772e66be3edb6b5fa4967397d9acc55fdbfd4bd8e42fe5ff28936df62e19b",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000073,
+        "toe_utc": "2026-12-23T03:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 10.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.833426893888888,
+      "ours": {
+        "along_km": 12.840113738168917,
+        "cross_km": -0.3321960393451182,
+        "radial_km": -1.9322562723851804,
+        "separation_km": 12.988937189772017
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 174,
+        "record_id": "8e4772e66be3edb6b5fa4967397d9acc55fdbfd4bd8e42fe5ff28936df62e19b",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:20:30.000000Z",
+        "toe_age_seconds": 817.1700349999967,
+        "toe_utc": "2026-12-23T03:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 10.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 10.916760227222223,
+      "ours": {
+        "along_km": 12.916548228746606,
+        "cross_km": -0.3242261213635694,
+        "radial_km": -1.856755774798133,
+        "separation_km": 13.053347567982618
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 175,
+        "record_id": "8c5996e15e21bc3d34c8b335f3eaa66893b0f4237f17d6976bae0c5697cc1973",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:35:42.000000Z",
+        "toe_age_seconds": 205.17003500000646,
+        "toe_utc": "2026-12-23T03:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.000093560555554,
+      "ours": {
+        "along_km": 12.988795400991295,
+        "cross_km": -0.31483664675386686,
+        "radial_km": -1.7814599643882205,
+        "separation_km": 13.114172779389097
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 175,
+        "record_id": "8c5996e15e21bc3d34c8b335f3eaa66893b0f4237f17d6976bae0c5697cc1973",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:35:42.000000Z",
+        "toe_age_seconds": 505.17003499999583,
+        "toe_utc": "2026-12-23T03:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.08342689388889,
+      "ours": {
+        "along_km": 13.057260947488308,
+        "cross_km": -0.30528285485548784,
+        "radial_km": -1.7059983851372449,
+        "separation_km": 13.171776325247967
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 175,
+        "record_id": "8c5996e15e21bc3d34c8b335f3eaa66893b0f4237f17d6976bae0c5697cc1973",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000043,
+        "toe_utc": "2026-12-23T03:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 11.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.166760227222223,
+      "ours": {
+        "along_km": 13.121108872748886,
+        "cross_km": -0.29466186945605044,
+        "radial_km": -1.631081228443293,
+        "separation_km": 13.225382778642775
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 176,
+        "record_id": "47fae5e98d60f3fef6d354e6d24482e69ce9ee63a21b2a86dc10018199ef2069",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:50:06.000000Z",
+        "toe_age_seconds": 241.1700350000025,
+        "toe_utc": "2026-12-23T03:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.250093560555557,
+      "ours": {
+        "along_km": 13.181850175209656,
+        "cross_km": -0.2846367723746628,
+        "radial_km": -1.5556749421600051,
+        "separation_km": 13.27638191148203
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 176,
+        "record_id": "47fae5e98d60f3fef6d354e6d24482e69ce9ee63a21b2a86dc10018199ef2069",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:50:06.000000Z",
+        "toe_age_seconds": 541.1700350000015,
+        "toe_utc": "2026-12-23T03:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T03:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.33342689388889,
+      "ours": {
+        "along_km": 13.23882598321147,
+        "cross_km": -0.27446387418305623,
+        "radial_km": -1.48034373324404,
+        "separation_km": 13.3241608141204
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 176,
+        "record_id": "47fae5e98d60f3fef6d354e6d24482e69ce9ee63a21b2a86dc10018199ef2069",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T03:50:06.000000Z",
+        "toe_age_seconds": 841.1700350000003,
+        "toe_utc": "2026-12-23T03:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 11.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.416760227222223,
+      "ours": {
+        "along_km": 13.292511646734607,
+        "cross_km": -0.26307583785529287,
+        "radial_km": -1.40384001800149,
+        "separation_km": 13.36902545330739
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 177,
+        "record_id": "e21ba4626bd00c8e0821aea2952df77006f2a8317a02d24f751830f83300f8ea",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:05:18.000000Z",
+        "toe_age_seconds": 229.17003500000064,
+        "toe_utc": "2026-12-23T04:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.500093560555559,
+      "ours": {
+        "along_km": 13.341925226754954,
+        "cross_km": -0.25258168430351724,
+        "radial_km": -1.328608119611481,
+        "separation_km": 13.410293277891553
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 177,
+        "record_id": "e21ba4626bd00c8e0821aea2952df77006f2a8317a02d24f751830f83300f8ea",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000092,
+        "toe_utc": "2026-12-23T04:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.583426893888888,
+      "ours": {
+        "along_km": 13.387608839632545,
+        "cross_km": -0.2419568689677266,
+        "radial_km": -1.2536802067168753,
+        "separation_km": 13.448357804213932
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 177,
+        "record_id": "e21ba4626bd00c8e0821aea2952df77006f2a8317a02d24f751830f83300f8ea",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:05:18.000000Z",
+        "toe_age_seconds": 829.1700349999985,
+        "toe_utc": "2026-12-23T04:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 11.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.666760227222223,
+      "ours": {
+        "along_km": 13.430950783094119,
+        "cross_km": -0.23061752300832317,
+        "radial_km": -1.1791786504951505,
+        "separation_km": 13.484586966963379
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 178,
+        "record_id": "78bc997285d2f768254fd992b9503f0ee3a4f1d4dc5620bd9753e41ac888f2fd",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000834,
+        "toe_utc": "2026-12-23T04:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.750093560555554,
+      "ours": {
+        "along_km": 13.46987509970043,
+        "cross_km": -0.2194693538483731,
+        "radial_km": -1.1055022090172235,
+        "separation_km": 13.516946294668418
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 178,
+        "record_id": "78bc997285d2f768254fd992b9503f0ee3a4f1d4dc5620bd9753e41ac888f2fd",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:20:30.000000Z",
+        "toe_age_seconds": 517.1700349999977,
+        "toe_utc": "2026-12-23T04:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 11.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.83342689388889,
+      "ours": {
+        "along_km": 13.505171115158195,
+        "cross_km": -0.2082078817500508,
+        "radial_km": -1.032322876496205,
+        "separation_km": 13.546168753306723
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 178,
+        "record_id": "78bc997285d2f768254fd992b9503f0ee3a4f1d4dc5620bd9753e41ac888f2fd",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000062,
+        "toe_utc": "2026-12-23T04:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 11.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 11.916760227222223,
+      "ours": {
+        "along_km": 13.534288519278858,
+        "cross_km": -0.1983512247154583,
+        "radial_km": -0.9587752336604215,
+        "separation_km": 13.569655812883031
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 179,
+        "record_id": "d2c253156dfad2324b8f7d375a7a108819aab6aa05d1019188c273001d6b378c",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:35:42.000000Z",
+        "toe_age_seconds": 205.17003500000646,
+        "toe_utc": "2026-12-23T04:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.000093560555557,
+      "ours": {
+        "along_km": 13.561786788861204,
+        "cross_km": -0.18722432834729175,
+        "radial_km": -0.8865057777839188,
+        "separation_km": 13.592019951048469
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 179,
+        "record_id": "d2c253156dfad2324b8f7d375a7a108819aab6aa05d1019188c273001d6b378c",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:35:42.000000Z",
+        "toe_age_seconds": 505.17003500000544,
+        "toe_utc": "2026-12-23T04:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.08342689388889,
+      "ours": {
+        "along_km": 13.585758930879093,
+        "cross_km": -0.17600099157796031,
+        "radial_km": -0.8149683451186267,
+        "separation_km": 13.611318653258504
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 179,
+        "record_id": "d2c253156dfad2324b8f7d375a7a108819aab6aa05d1019188c273001d6b378c",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T04:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000043,
+        "toe_utc": "2026-12-23T04:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 12.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.166760227222223,
+      "ours": {
+        "along_km": 13.60517675398313,
+        "cross_km": -0.16417777463723865,
+        "radial_km": -0.7447315687347245,
+        "separation_km": 13.626533453460489
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 180,
+        "record_id": "ba1b2aa41f9c8007fa00127bd39122e8b903eda4bc44cfb3513a733f9278fb0a",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T04:50:06.000000Z",
+        "toe_age_seconds": 241.1700350000025,
+        "toe_utc": "2026-12-23T04:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.250093560555559,
+      "ours": {
+        "along_km": 13.62212738409605,
+        "cross_km": -0.15269045252320407,
+        "radial_km": -0.675169452161378,
+        "separation_km": 13.63970390558252
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 180,
+        "record_id": "ba1b2aa41f9c8007fa00127bd39122e8b903eda4bc44cfb3513a733f9278fb0a",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T04:50:06.000000Z",
+        "toe_age_seconds": 541.170035000011,
+        "toe_utc": "2026-12-23T04:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T04:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.333426893888891,
+      "ours": {
+        "along_km": 13.635716398072786,
+        "cross_km": -0.141124367544154,
+        "radial_km": -0.6065414548664587,
+        "separation_km": 13.649929315284284
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 180,
+        "record_id": "ba1b2aa41f9c8007fa00127bd39122e8b903eda4bc44cfb3513a733f9278fb0a",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T04:50:06.000000Z",
+        "toe_age_seconds": 841.17003500001,
+        "toe_utc": "2026-12-23T04:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 12.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.416760227222223,
+      "ours": {
+        "along_km": 13.647938467264943,
+        "cross_km": -0.13128083962662762,
+        "radial_km": -0.5363338465283278,
+        "separation_km": 13.659103669715487
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 181,
+        "record_id": "3edf8dd442009841be8125320f33dc30bcc42b3bbd27d840006f85ea548c02e4",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T05:05:18.000000Z",
+        "toe_age_seconds": 229.17003500001022,
+        "toe_utc": "2026-12-23T05:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.500093560555557,
+      "ours": {
+        "along_km": 13.655092266873199,
+        "cross_km": -0.11976870448627483,
+        "radial_km": -0.46937946965841604,
+        "separation_km": 13.663682023742039
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 181,
+        "record_id": "3edf8dd442009841be8125320f33dc30bcc42b3bbd27d840006f85ea548c02e4",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T05:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000092,
+        "toe_utc": "2026-12-23T05:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.58342689388889,
+      "ours": {
+        "along_km": 13.659049194322488,
+        "cross_km": -0.10819535146409055,
+        "radial_km": -0.40352635373645523,
+        "separation_km": 13.665436862579991
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 181,
+        "record_id": "3edf8dd442009841be8125320f33dc30bcc42b3bbd27d840006f85ea548c02e4",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T05:05:18.000000Z",
+        "toe_age_seconds": 829.170035000008,
+        "toe_utc": "2026-12-23T05:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 12.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.666760227222223,
+      "ours": {
+        "along_km": 13.662140637666665,
+        "cross_km": -0.09110230766505523,
+        "radial_km": -0.33763635037139567,
+        "separation_km": 13.666615701736
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 182,
+        "record_id": "f4119277b8f2d06922d098eba1734060708f9d6ea5936f584ef121adbc348e15",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000834,
+        "toe_utc": "2026-12-23T05:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.750093560555557,
+      "ours": {
+        "along_km": 13.660393217511277,
+        "cross_km": -0.07832472355773015,
+        "radial_km": -0.27382878634031466,
+        "separation_km": 13.663361951715144
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 182,
+        "record_id": "f4119277b8f2d06922d098eba1734060708f9d6ea5936f584ef121adbc348e15",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000073,
+        "toe_utc": "2026-12-23T05:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 12.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.83342689388889,
+      "ours": {
+        "along_km": 13.655640759277167,
+        "cross_km": -0.06550599441430131,
+        "radial_km": -0.21126282186599898,
+        "separation_km": 13.657431953395886
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 182,
+        "record_id": "f4119277b8f2d06922d098eba1734060708f9d6ea5936f584ef121adbc348e15",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000062,
+        "toe_utc": "2026-12-23T05:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 12.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 12.916760227222223,
+      "ours": {
+        "along_km": 13.64614262746307,
+        "cross_km": -0.05789730201767194,
+        "radial_km": -0.1510453846081242,
+        "separation_km": 13.647101355777242
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 183,
+        "record_id": "9cc04d594efc1302ae59449105a6dc0932193811b59ee74888622e3b4f8a83ca",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:35:42.000000Z",
+        "toe_age_seconds": 205.1700350000017,
+        "toe_utc": "2026-12-23T05:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.000093560555559,
+      "ours": {
+        "along_km": 13.635330818474376,
+        "cross_km": -0.04594340190417586,
+        "radial_km": -0.09135161951627535,
+        "separation_km": 13.635714225657706
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 183,
+        "record_id": "9cc04d594efc1302ae59449105a6dc0932193811b59ee74888622e3b4f8a83ca",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:35:42.000000Z",
+        "toe_age_seconds": 505.1700350000102,
+        "toe_utc": "2026-12-23T05:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.083426893888891,
+      "ours": {
+        "along_km": 13.621751974553385,
+        "cross_km": -0.03396383091944134,
+        "radial_km": -0.03305916337887376,
+        "separation_km": 13.62183443249635
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 183,
+        "record_id": "9cc04d594efc1302ae59449105a6dc0932193811b59ee74888622e3b4f8a83ca",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000092,
+        "toe_utc": "2026-12-23T05:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 13.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.166760227222223,
+      "ours": {
+        "along_km": 13.605657670035763,
+        "cross_km": -0.021375735208850655,
+        "radial_km": 0.023819816947329157,
+        "separation_km": 13.60569531262324
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 184,
+        "record_id": "6a3c2e25c8423f2abc7886dc91311e45da26c5a9762cc180323b80d62c16c41d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:50:06.000000Z",
+        "toe_age_seconds": 241.17003500000732,
+        "toe_utc": "2026-12-23T05:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.250093560555557,
+      "ours": {
+        "along_km": 13.586785601802754,
+        "cross_km": -0.009319471206058508,
+        "radial_km": 0.07944296224222172,
+        "separation_km": 13.587021050478578
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 184,
+        "record_id": "6a3c2e25c8423f2abc7886dc91311e45da26c5a9762cc180323b80d62c16c41d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:50:06.000000Z",
+        "toe_age_seconds": 541.1700350000062,
+        "toe_utc": "2026-12-23T05:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T05:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.33342689388889,
+      "ours": {
+        "along_km": 13.565384759864433,
+        "cross_km": 0.0027456363960167594,
+        "radial_km": 0.1335391389882891,
+        "separation_km": 13.566042308769465
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 184,
+        "record_id": "6a3c2e25c8423f2abc7886dc91311e45da26c5a9762cc180323b80d62c16c41d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T05:50:06.000000Z",
+        "toe_age_seconds": 841.1700350000052,
+        "toe_utc": "2026-12-23T05:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 13.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.416760227222223,
+      "ours": {
+        "along_km": 13.541241452921284,
+        "cross_km": 0.015151015393131934,
+        "radial_km": 0.18537053044444332,
+        "separation_km": 13.542518668000367
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 185,
+        "record_id": "b54e280b232e5719a82646b5cbb33ce5ba9a82695020ea2d0383281a8710b153",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:05:18.000000Z",
+        "toe_age_seconds": 229.17003500000544,
+        "toe_utc": "2026-12-23T06:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.500093560555557,
+      "ours": {
+        "along_km": 13.515159046475986,
+        "cross_km": 0.0272807877607252,
+        "radial_km": 0.23610114307117308,
+        "separation_km": 13.517248686129957
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 185,
+        "record_id": "b54e280b232e5719a82646b5cbb33ce5ba9a82695020ea2d0383281a8710b153",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000044,
+        "toe_utc": "2026-12-23T06:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.58342689388889,
+      "ours": {
+        "along_km": 13.486823972108633,
+        "cross_km": 0.03940292875996115,
+        "radial_km": 0.285204793142077,
+        "separation_km": 13.489896783128852
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 185,
+        "record_id": "b54e280b232e5719a82646b5cbb33ce5ba9a82695020ea2d0383281a8710b153",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:05:18.000000Z",
+        "toe_age_seconds": 829.1700350000033,
+        "toe_utc": "2026-12-23T06:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 13.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.666760227222223,
+      "ours": {
+        "along_km": 13.455485081670034,
+        "cross_km": 0.05092735702549838,
+        "radial_km": 0.33217509464405537,
+        "separation_km": 13.4596810018752
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 186,
+        "record_id": "ef30e1c6cbd14b9a7405d471c2d196e2b92ca3361941ba7fe844293f0e4de1d8",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T06:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000357,
+        "toe_utc": "2026-12-23T06:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.750093560555557,
+      "ours": {
+        "along_km": 13.422918773070894,
+        "cross_km": 0.0629317008900214,
+        "radial_km": 0.3778340958340426,
+        "separation_km": 13.42838290306806
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 186,
+        "record_id": "ef30e1c6cbd14b9a7405d471c2d196e2b92ca3361941ba7fe844293f0e4de1d8",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T06:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000073,
+        "toe_utc": "2026-12-23T06:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 13.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.83342689388889,
+      "ours": {
+        "along_km": 13.388384775210568,
+        "cross_km": 0.07491287275531193,
+        "radial_km": 0.42178231075250744,
+        "separation_km": 13.395236434839749
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 186,
+        "record_id": "ef30e1c6cbd14b9a7405d471c2d196e2b92ca3361941ba7fe844293f0e4de1d8",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T06:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000062,
+        "toe_utc": "2026-12-23T06:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 13.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 13.916760227222223,
+      "ours": {
+        "along_km": 13.350941277400477,
+        "cross_km": 0.0871391140442044,
+        "radial_km": 0.46285993995985275,
+        "separation_km": 13.359246443636405
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 187,
+        "record_id": "6ef35e2f3ca63d32a5547c5dd06de6d206757cd0f59587fcc98ea77396d7cca0",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:35:42.000000Z",
+        "toe_age_seconds": 205.1700350000017,
+        "toe_utc": "2026-12-23T06:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.000093560555557,
+      "ours": {
+        "along_km": 13.312548759505901,
+        "cross_km": 0.09908422222839362,
+        "radial_km": 0.5032301290103277,
+        "separation_km": 13.322425181627423
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 187,
+        "record_id": "6ef35e2f3ca63d32a5547c5dd06de6d206757cd0f59587fcc98ea77396d7cca0",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:35:42.000000Z",
+        "toe_age_seconds": 505.1700350000006,
+        "toe_utc": "2026-12-23T06:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.08342689388889,
+      "ours": {
+        "along_km": 13.272483008264562,
+        "cross_km": 0.11099110539087187,
+        "radial_km": 0.5418200971263122,
+        "separation_km": 13.284001401979651
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 187,
+        "record_id": "6ef35e2f3ca63d32a5547c5dd06de6d206757cd0f59587fcc98ea77396d7cca0",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000043,
+        "toe_utc": "2026-12-23T06:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 14.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.166760227222223,
+      "ours": {
+        "along_km": 13.231159744140193,
+        "cross_km": 0.12306060779945147,
+        "radial_km": 0.5792696496888571,
+        "separation_km": 13.244405815860468
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 188,
+        "record_id": "eb8e956bd6f4ca148fa054f9cebdc8e94dcd3bfd332ae2975410241a58e7e466",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:50:06.000000Z",
+        "toe_age_seconds": 241.17003500000732,
+        "toe_utc": "2026-12-23T06:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.250093560555557,
+      "ours": {
+        "along_km": 13.188070246532826,
+        "cross_km": 0.13486155454944393,
+        "radial_km": 0.6142743639586863,
+        "separation_km": 13.203057125552276
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 188,
+        "record_id": "eb8e956bd6f4ca148fa054f9cebdc8e94dcd3bfd332ae2975410241a58e7e466",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:50:06.000000Z",
+        "toe_age_seconds": 541.1700350000062,
+        "toe_utc": "2026-12-23T06:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T06:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.33342689388889,
+      "ours": {
+        "along_km": 13.143604197173344,
+        "cross_km": 0.14660944155224345,
+        "radial_km": 0.6474647685517491,
+        "separation_km": 13.160358515132506
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 188,
+        "record_id": "eb8e956bd6f4ca148fa054f9cebdc8e94dcd3bfd332ae2975410241a58e7e466",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T06:50:06.000000Z",
+        "toe_age_seconds": 841.1700350000052,
+        "toe_utc": "2026-12-23T06:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 14.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.416760227222223,
+      "ours": {
+        "along_km": 13.095776999303757,
+        "cross_km": 0.16128984101015093,
+        "radial_km": 0.6852517904801383,
+        "separation_km": 13.114684885450455
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 189,
+        "record_id": "a9d18c171113f8219babd5f8f1af6b7ec12d7c86f68d87443354c02692562102",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:05:18.000000Z",
+        "toe_age_seconds": 229.17003500000064,
+        "toe_utc": "2026-12-23T07:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.500093560555557,
+      "ours": {
+        "along_km": 13.048954270289228,
+        "cross_km": 0.17318260575303765,
+        "radial_km": 0.7152194532699413,
+        "separation_km": 13.069687778572623
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 189,
+        "record_id": "a9d18c171113f8219babd5f8f1af6b7ec12d7c86f68d87443354c02692562102",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000044,
+        "toe_utc": "2026-12-23T07:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.58342689388889,
+      "ours": {
+        "along_km": 13.001035361143646,
+        "cross_km": 0.18500648454715607,
+        "radial_km": 0.7433723061897995,
+        "separation_km": 13.023584385515456
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 189,
+        "record_id": "a9d18c171113f8219babd5f8f1af6b7ec12d7c86f68d87443354c02692562102",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:05:18.000000Z",
+        "toe_age_seconds": 829.1700350000033,
+        "toe_utc": "2026-12-23T07:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 14.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.666760227222223,
+      "ours": {
+        "along_km": 12.948362903314631,
+        "cross_km": 0.19580659937912903,
+        "radial_km": 0.7633809058415694,
+        "separation_km": 12.972324098159838
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 190,
+        "record_id": "d4e776d764a82a20ecb5eb4c32551fe0080e96086f9f6962eb9a1721ef5ca33d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000357,
+        "toe_utc": "2026-12-23T07:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.750093560555557,
+      "ours": {
+        "along_km": 12.89776944799696,
+        "cross_km": 0.20730324822589616,
+        "radial_km": 0.7877304999399628,
+        "separation_km": 12.92346512011947
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 190,
+        "record_id": "d4e776d764a82a20ecb5eb4c32551fe0080e96086f9f6962eb9a1721ef5ca33d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000025,
+        "toe_utc": "2026-12-23T07:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 14.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.83342689388889,
+      "ours": {
+        "along_km": 12.84638443373292,
+        "cross_km": 0.21871764241893624,
+        "radial_km": 0.8102314338056265,
+        "separation_km": 12.873768112044255
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 190,
+        "record_id": "d4e776d764a82a20ecb5eb4c32551fe0080e96086f9f6962eb9a1721ef5ca33d",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000062,
+        "toe_utc": "2026-12-23T07:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 14.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 14.916760227222223,
+      "ours": {
+        "along_km": 12.796185610590065,
+        "cross_km": 0.23086558420580208,
+        "radial_km": 0.8349011982476273,
+        "separation_km": 12.825471730485326
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 191,
+        "record_id": "ffb4891d6f943897053ed5111e64e52d4e3ba237bccf9702cd013c4fd7aa25d7",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:35:42.000000Z",
+        "toe_age_seconds": 205.17003500000646,
+        "toe_utc": "2026-12-23T07:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.000093560555557,
+      "ours": {
+        "along_km": 12.744137505486277,
+        "cross_km": 0.2422025726005837,
+        "radial_km": 0.8536406552350909,
+        "separation_km": 12.774991397773485
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 191,
+        "record_id": "ffb4891d6f943897053ed5111e64e52d4e3ba237bccf9702cd013c4fd7aa25d7",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:35:42.000000Z",
+        "toe_age_seconds": 505.17003500000544,
+        "toe_utc": "2026-12-23T07:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.08342689388889,
+      "ours": {
+        "along_km": 12.691596635357271,
+        "cross_km": 0.25344411957515406,
+        "radial_km": 0.870595627452299,
+        "separation_km": 12.72394576469494
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 191,
+        "record_id": "ffb4891d6f943897053ed5111e64e52d4e3ba237bccf9702cd013c4fd7aa25d7",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T07:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000043,
+        "toe_utc": "2026-12-23T07:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 15.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.166760227222222,
+      "ours": {
+        "along_km": 12.64168437954371,
+        "cross_km": 0.26311309366630026,
+        "radial_km": 0.8854902331265422,
+        "separation_km": 12.675389753574466
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 192,
+        "record_id": "01ceec9b4115fdca7a2dc4383e861b4afbe8483d5841cfcd47cabc5e45e2a8da",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:50:06.000000Z",
+        "toe_age_seconds": 241.1700350000025,
+        "toe_utc": "2026-12-23T07:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.250093560555557,
+      "ours": {
+        "along_km": 12.58907416328498,
+        "cross_km": 0.2737502207641892,
+        "radial_km": 0.8989323699186609,
+        "separation_km": 12.624096279644949
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 192,
+        "record_id": "01ceec9b4115fdca7a2dc4383e861b4afbe8483d5841cfcd47cabc5e45e2a8da",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:50:06.000000Z",
+        "toe_age_seconds": 541.1700350000062,
+        "toe_utc": "2026-12-23T07:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T07:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.33342689388889,
+      "ours": {
+        "along_km": 12.536252455692363,
+        "cross_km": 0.28428098178902844,
+        "radial_km": 0.9106690300092376,
+        "separation_km": 12.572500124942442
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:23.483878+00:00",
+        "health": 0,
+        "iodec": 192,
+        "record_id": "01ceec9b4115fdca7a2dc4383e861b4afbe8483d5841cfcd47cabc5e45e2a8da",
+        "snapshot_sha256": "bf3f4f73aebdf0d52dfde93f4185815ed2c865fd4d9406b7244082535fcb6fe1",
+        "toc_utc": "2026-12-23T07:50:06.000000Z",
+        "toe_age_seconds": 841.1700350000052,
+        "toe_utc": "2026-12-23T07:50:06.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:04:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 15.416666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.416760227222223,
+      "ours": {
+        "along_km": 12.479006973835629,
+        "cross_km": 0.29681648997968746,
+        "radial_km": 0.9200926684689372,
+        "separation_km": 12.51640066474114
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 193,
+        "record_id": "85df66c4c1c5b644251cdcf6b2125fdde107f2d05a6b534830d6365d2ff9ae6e",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:05:18.000000Z",
+        "toe_age_seconds": 229.17003500000544,
+        "toe_utc": "2026-12-23T08:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:09:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.5,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.500093560555554,
+      "ours": {
+        "along_km": 12.425165815371031,
+        "cross_km": 0.3074451527870825,
+        "radial_km": 0.9282122921618314,
+        "separation_km": 12.463580790477412
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 193,
+        "record_id": "85df66c4c1c5b644251cdcf6b2125fdde107f2d05a6b534830d6365d2ff9ae6e",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:05:18.000000Z",
+        "toe_age_seconds": 529.1700350000044,
+        "toe_utc": "2026-12-23T08:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:14:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.583333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.58342689388889,
+      "ours": {
+        "along_km": 12.371392005385559,
+        "cross_km": 0.3179554162147892,
+        "radial_km": 0.9346606860826928,
+        "separation_km": 12.410722235056534
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 193,
+        "record_id": "85df66c4c1c5b644251cdcf6b2125fdde107f2d05a6b534830d6365d2ff9ae6e",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:05:18.000000Z",
+        "toe_age_seconds": 829.170035000008,
+        "toe_utc": "2026-12-23T08:05:18.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:19:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 15.666666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.666760227222223,
+      "ours": {
+        "along_km": 12.31932362605404,
+        "cross_km": 0.32897591507723595,
+        "radial_km": 0.9397365293311623,
+        "separation_km": 12.35949289011137
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 194,
+        "record_id": "9d5633c1871acdce4c3c2f1cd4491f18c30a9a140dabcc3dfd7a9a564c5540ce",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:20:30.000000Z",
+        "toe_age_seconds": 217.17003500000357,
+        "toe_utc": "2026-12-23T08:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:24:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.75,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.750093560555557,
+      "ours": {
+        "along_km": 12.266240551663163,
+        "cross_km": 0.33935619709335924,
+        "radial_km": 0.9429750371389297,
+        "separation_km": 12.307112651651428
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 194,
+        "record_id": "9d5633c1871acdce4c3c2f1cd4491f18c30a9a140dabcc3dfd7a9a564c5540ce",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:20:30.000000Z",
+        "toe_age_seconds": 517.1700350000025,
+        "toe_utc": "2026-12-23T08:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:29:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 15.833333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.83342689388889,
+      "ours": {
+        "along_km": 12.213477765262146,
+        "cross_km": 0.34960709874259915,
+        "radial_km": 0.9446469403816478,
+        "separation_km": 12.254942761515311
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 194,
+        "record_id": "9d5633c1871acdce4c3c2f1cd4491f18c30a9a140dabcc3dfd7a9a564c5540ce",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:20:30.000000Z",
+        "toe_age_seconds": 817.1700350000015,
+        "toe_utc": "2026-12-23T08:20:30.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:34:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing",
+        "reference_message_change"
+      ],
+      "forecast_age_hours": 15.916666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 15.916760227222222,
+      "ours": {
+        "along_km": 12.16074195359476,
+        "cross_km": 0.35954522109010056,
+        "radial_km": 0.9451026105527148,
+        "separation_km": 12.202710214227084
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 205.1700350000017,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:39:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 16.0,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 16.000093560555555,
+      "ours": {
+        "along_km": 12.10878266093644,
+        "cross_km": 0.3694799107390899,
+        "radial_km": 0.9437606792630332,
+        "separation_km": 12.151124110713289
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 505.17003500000544,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:44:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 16.083333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 16.08342689388889,
+      "ours": {
+        "along_km": 12.057377600982363,
+        "cross_km": 0.37927534113869626,
+        "radial_km": 0.9409577327785886,
+        "separation_km": 12.09998371287924
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 805.1700350000043,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:49:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 16.166666667,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 16.166760227222223,
+      "ours": {
+        "along_km": 12.006600248728544,
+        "cross_km": 0.3889283816627025,
+        "radial_km": 0.9367334882495462,
+        "separation_km": 12.049364483110272
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 1105.1700350000033,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:54:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 16.25,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 16.250093560555555,
+      "ours": {
+        "along_km": 11.956521443102694,
+        "cross_km": 0.398435976006219,
+        "radial_km": 0.9311292888571835,
+        "separation_km": 11.99933989846601
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 1405.1700350000021,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T08:59:07.170035Z"
+    },
+    {
+      "flags": [
+        "frozen_gp_missing",
+        "latest_gp_missing"
+      ],
+      "forecast_age_hours": 16.333333333,
+      "frozen_gp": null,
+      "latest_gp": null,
+      "model_age_hours": 16.33342689388889,
+      "ours": {
+        "along_km": 11.907209282856993,
+        "cross_km": 0.4077951281536895,
+        "radial_km": 0.9241880099226095,
+        "separation_km": 11.94998130751619
+      },
+      "reference": {
+        "first_received_at": "2026-12-23T09:07:21.686912+00:00",
+        "health": 0,
+        "iodec": 195,
+        "record_id": "1afa9ae457369258fe69f10c968e6b122fe42f10f951af570f9ed298c1db63c9",
+        "snapshot_sha256": "f418fa87dfacbb3fe69c2fb37d08529e9695fde4f07845b03413919f7e5d9fa2",
+        "toc_utc": "2026-12-23T08:35:42.000000Z",
+        "toe_age_seconds": 1705.170035000006,
+        "toe_utc": "2026-12-23T08:35:42.000000Z",
+        "ura_m": 2.0
+      },
+      "utc": "2026-12-23T09:04:07.170035Z"
     }
   ]
 }
