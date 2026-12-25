@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T16:33:59.486029+00:00",
+  "generated_at": "2026-12-25T21:37:45.962353+00:00",
   "acquisition": {
     "schema_version": "1.0.0",
     "mode": "current-day acquisition",
     "day_utc": "2026-12-25",
-    "checked_at": "2026-12-25T16:33:57.226315+00:00",
+    "checked_at": "2026-12-25T21:37:43.073216+00:00",
     "directory": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/359/",
-    "directory_sha256": "e12af424817bc2fd23945aa1e951d3c06188c0e4ca35c1385f7021170a2aceb7",
+    "directory_sha256": "7734e2ce94aa5857df58776a562d1abb001b0efb903991cc0e80f68c33e1f030",
     "discovered_files": [
       "BRDC00WRD_S_20263590000_01D_MN.rnx.gz",
       "BRDC00WRD_R_20263590000_01D_MN.rnx.gz"
@@ -15,19 +15,21 @@
     "attempts": [
       {
         "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/359/BRDC00WRD_S_20263590000_01D_MN.rnx.gz",
-        "sha256": "ff7ef53ad5111367c0e758713d5d2fff891f0de2db82b9baacee8b138d0aa87c",
+        "sha256": "b4c8968f9ac801a4187f0a9c8eaee2c880a3efcf73de5b270168bd279632c945",
         "accepted": true,
         "assessment": {
-          "checked_at": "2026-12-25T16:33:57.226315+00:00",
+          "checked_at": "2026-12-25T21:37:43.073216+00:00",
           "satellites": [
             {
               "prn": "I02",
-              "usable_now": true,
-              "flags": [],
+              "usable_now": false,
+              "flags": [
+                "broadcast_gap"
+              ],
               "toc_utc": "2026-12-25T14:50:06.000Z",
               "toe_utc": "2026-12-25T14:50:06.000Z",
               "latest_toc_utc": "2026-12-25T14:50:06.000Z",
-              "toe_age_seconds": 6231.226314999997,
+              "toe_age_seconds": 24457.073215999997,
               "iodec": 220,
               "health": 0,
               "ura_m": 2.0,
@@ -43,7 +45,7 @@
               "toc_utc": "2026-12-25T06:50:06.000Z",
               "toe_utc": "2026-12-25T06:50:06.000Z",
               "latest_toc_utc": "2026-12-25T06:50:06.000Z",
-              "toe_age_seconds": 35031.22631500001,
+              "toe_age_seconds": 53257.07321600001,
               "iodec": 188,
               "health": 0,
               "ura_m": 2.0,
@@ -54,15 +56,15 @@
               "prn": "I10",
               "usable_now": true,
               "flags": [],
-              "toc_utc": "2026-12-25T15:59:42.000Z",
-              "toe_utc": "2026-12-25T15:59:42.000Z",
-              "latest_toc_utc": "2026-12-25T15:59:42.000Z",
-              "toe_age_seconds": 2055.2263149999962,
-              "iodec": 8,
+              "toc_utc": "2026-12-25T19:59:42.000Z",
+              "toe_utc": "2026-12-25T19:59:42.000Z",
+              "latest_toc_utc": "2026-12-25T19:59:42.000Z",
+              "toe_age_seconds": 5881.073216000001,
+              "iodec": 10,
               "health": 0,
               "ura_m": 2.0,
-              "ephemeris_key": "I10:1482249600:8",
-              "record_count": 2
+              "ephemeris_key": "I10:1482264000:10",
+              "record_count": 4
             },
             {
               "prn": "I11",
@@ -74,18 +76,32 @@
               "toc_utc": "2026-12-25T12:50:06.000Z",
               "toe_utc": "2026-12-25T12:50:06.000Z",
               "latest_toc_utc": "2026-12-25T12:50:06.000Z",
-              "toe_age_seconds": 13431.226315000009,
+              "toe_age_seconds": 31657.07321600001,
               "iodec": 212,
               "health": 0,
               "ura_m": 8192.0,
               "ephemeris_key": "I11:1482238224:212",
               "record_count": 25
+            },
+            {
+              "prn": "I12",
+              "usable_now": true,
+              "flags": [],
+              "toc_utc": "2026-12-25T20:35:42.000Z",
+              "toe_utc": "2026-12-25T20:35:42.000Z",
+              "latest_toc_utc": "2026-12-25T20:35:42.000Z",
+              "toe_age_seconds": 3721.0732159999984,
+              "iodec": 243,
+              "health": 0,
+              "ura_m": 2.0,
+              "ephemeris_key": "I12:1482266160:243",
+              "record_count": 6
             }
           ],
-          "satellites_present": 4,
+          "satellites_present": 5,
           "usable_satellites": 2,
-          "max_usable_toe_age_seconds": 6231.226314999997,
-          "median_usable_toe_age_seconds": 4143.226314999996,
+          "max_usable_toe_age_seconds": 5881.073216000001,
+          "median_usable_toe_age_seconds": 4801.073216,
           "validity_limit_seconds": 7200,
           "validity_basis": "Conservative analysis cutoff based on ISRO SPS ICD v1.1 section 6.2.1.3 nominal 2-hour update cadence; this is NOT an ICD fit-interval guarantee.",
           "validity_status": "analysis policy only; no independently confirmed ICD fit-interval guarantee",
@@ -94,24 +110,24 @@
       },
       {
         "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/359/BRDC00WRD_R_20263590000_01D_MN.rnx.gz",
-        "sha256": "6e7e299a9fcde11f4b4c6af87273df48234a8612b2a574464fe1f4d39bcc6723",
+        "sha256": "734d1f446a9cf57b78ce9bfd924b13f9754855aa07467fd05afc7208a2b7d9c3",
         "accepted": true,
         "assessment": {
-          "checked_at": "2026-12-25T16:33:57.226315+00:00",
+          "checked_at": "2026-12-25T21:37:43.073216+00:00",
           "satellites": [
             {
               "prn": "I02",
               "usable_now": true,
               "flags": [],
-              "toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_utc": "2026-12-25T15:50:06.000Z",
-              "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_age_seconds": 2631.226313909796,
-              "iodec": 224,
+              "toc_utc": "2026-12-25T20:50:06.000Z",
+              "toe_utc": "2026-12-25T20:50:06.000Z",
+              "latest_toc_utc": "2026-12-25T20:50:06.000Z",
+              "toe_age_seconds": 2857.073214909753,
+              "iodec": 244,
               "health": 0,
               "ura_m": 2.0,
-              "ephemeris_key": "I02:1482249024:224",
-              "record_count": 16
+              "ephemeris_key": "I02:1482267024:244",
+              "record_count": 17
             },
             {
               "prn": "I06",
@@ -123,7 +139,7 @@
               "toc_utc": "2026-12-24T01:05:02.000Z",
               "toe_utc": "2026-12-24T01:05:02.000Z",
               "latest_toc_utc": "2026-12-24T01:05:02.000Z",
-              "toe_age_seconds": 142135.22631391004,
+              "toe_age_seconds": 160361.07321491002,
               "iodec": 85,
               "health": 1,
               "ura_m": 11.3,
@@ -134,15 +150,15 @@
               "prn": "I09",
               "usable_now": true,
               "flags": [],
-              "toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_utc": "2026-12-25T15:50:06.000Z",
-              "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_age_seconds": 2631.226313909796,
-              "iodec": 224,
+              "toc_utc": "2026-12-25T20:50:06.000Z",
+              "toe_utc": "2026-12-25T20:50:06.000Z",
+              "latest_toc_utc": "2026-12-25T20:50:06.000Z",
+              "toe_age_seconds": 2857.073214909753,
+              "iodec": 244,
               "health": 0,
               "ura_m": 2.0,
-              "ephemeris_key": "I09:1482249024:224",
-              "record_count": 14
+              "ephemeris_key": "I09:1482267024:244",
+              "record_count": 17
             },
             {
               "prn": "I10",
@@ -150,52 +166,35 @@
               "flags": [
                 "broadcast_gap"
               ],
-              "toc_utc": "2026-12-25T13:59:42.000Z",
-              "toe_utc": "2026-12-25T13:59:42.000Z",
-              "latest_toc_utc": "2026-12-25T13:59:42.000Z",
-              "toe_age_seconds": 9255.226313909807,
-              "iodec": 7,
+              "toc_utc": "2026-12-25T17:59:42.000Z",
+              "toe_utc": "2026-12-25T17:59:42.000Z",
+              "latest_toc_utc": "2026-12-25T17:59:42.000Z",
+              "toe_age_seconds": 13081.073214909778,
+              "iodec": 9,
               "health": 0,
               "ura_m": 2.0,
-              "ephemeris_key": "I10:1482242400:7",
+              "ephemeris_key": "I10:1482256800:9",
               "record_count": 2
-            },
-            {
-              "prn": "I11",
-              "usable_now": false,
-              "flags": [
-                "broadcast_gap",
-                "broadcast_ura_unavailable"
-              ],
-              "toc_utc": "2026-12-25T12:05:18.000Z",
-              "toe_utc": "2026-12-25T12:05:18.000Z",
-              "latest_toc_utc": "2026-12-25T12:05:18.000Z",
-              "toe_age_seconds": 16119.226313909818,
-              "iodec": 209,
-              "health": 0,
-              "ura_m": 8192.0,
-              "ephemeris_key": "I11:1482235536:209",
-              "record_count": 1
             },
             {
               "prn": "I12",
               "usable_now": true,
               "flags": [],
-              "toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_utc": "2026-12-25T15:50:06.000Z",
-              "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-              "toe_age_seconds": 2631.226313909796,
-              "iodec": 224,
+              "toc_utc": "2026-12-25T19:50:06.000Z",
+              "toe_utc": "2026-12-25T19:50:06.000Z",
+              "latest_toc_utc": "2026-12-25T19:50:06.000Z",
+              "toe_age_seconds": 6457.073214909764,
+              "iodec": 240,
               "health": 0,
               "ura_m": 2.0,
-              "ephemeris_key": "I12:1482249024:224",
-              "record_count": 13
+              "ephemeris_key": "I12:1482263424:240",
+              "record_count": 9
             }
           ],
-          "satellites_present": 6,
+          "satellites_present": 5,
           "usable_satellites": 3,
-          "max_usable_toe_age_seconds": 2631.226313909796,
-          "median_usable_toe_age_seconds": 2631.226313909796,
+          "max_usable_toe_age_seconds": 6457.073214909764,
+          "median_usable_toe_age_seconds": 2857.073214909753,
           "validity_limit_seconds": 7200,
           "validity_basis": "Conservative analysis cutoff based on ISRO SPS ICD v1.1 section 6.2.1.3 nominal 2-hour update cadence; this is NOT an ICD fit-interval guarantee.",
           "validity_status": "analysis policy only; no independently confirmed ICD fit-interval guarantee",
@@ -205,31 +204,31 @@
     ],
     "accepted": true,
     "selected_input": {
-      "sha256": "6e7e299a9fcde11f4b4c6af87273df48234a8612b2a574464fe1f4d39bcc6723",
-      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/6e7e299a9fcde11f4b4c6af87273df48234a8612b2a574464fe1f4d39bcc6723.rnx.gz",
+      "sha256": "734d1f446a9cf57b78ce9bfd924b13f9754855aa07467fd05afc7208a2b7d9c3",
+      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/734d1f446a9cf57b78ce9bfd924b13f9754855aa07467fd05afc7208a2b7d9c3.rnx.gz",
       "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/359/BRDC00WRD_R_20263590000_01D_MN.rnx.gz",
-      "retrieved_at": "2026-12-25T16:33:57.146688+00:00",
+      "retrieved_at": "2026-12-25T21:37:43.005534+00:00",
       "http_status": 200,
-      "http_etag": "\"41307-6637790fef58b\"",
-      "server_last_modified": "Fri, 25 Dec 2026 16:10:45 GMT",
-      "first_received_at": "2026-12-25T16:33:57.145987+00:00"
+      "http_etag": "\"3f3d1-6637bc169e1f2\"",
+      "server_last_modified": "Fri, 25 Dec 2026 21:10:37 GMT",
+      "first_received_at": "2026-12-25T21:37:43.004839+00:00"
     },
     "freshness": {
-      "checked_at": "2026-12-25T16:33:57.226315+00:00",
+      "checked_at": "2026-12-25T21:37:43.073216+00:00",
       "satellites": [
         {
           "prn": "I02",
           "usable_now": true,
           "flags": [],
-          "toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_utc": "2026-12-25T15:50:06.000Z",
-          "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_age_seconds": 2631.226313909796,
-          "iodec": 224,
+          "toc_utc": "2026-12-25T20:50:06.000Z",
+          "toe_utc": "2026-12-25T20:50:06.000Z",
+          "latest_toc_utc": "2026-12-25T20:50:06.000Z",
+          "toe_age_seconds": 2857.073214909753,
+          "iodec": 244,
           "health": 0,
           "ura_m": 2.0,
-          "ephemeris_key": "I02:1482249024:224",
-          "record_count": 16
+          "ephemeris_key": "I02:1482267024:244",
+          "record_count": 17
         },
         {
           "prn": "I06",
@@ -241,7 +240,7 @@
           "toc_utc": "2026-12-24T01:05:02.000Z",
           "toe_utc": "2026-12-24T01:05:02.000Z",
           "latest_toc_utc": "2026-12-24T01:05:02.000Z",
-          "toe_age_seconds": 142135.22631391004,
+          "toe_age_seconds": 160361.07321491002,
           "iodec": 85,
           "health": 1,
           "ura_m": 11.3,
@@ -252,15 +251,15 @@
           "prn": "I09",
           "usable_now": true,
           "flags": [],
-          "toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_utc": "2026-12-25T15:50:06.000Z",
-          "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_age_seconds": 2631.226313909796,
-          "iodec": 224,
+          "toc_utc": "2026-12-25T20:50:06.000Z",
+          "toe_utc": "2026-12-25T20:50:06.000Z",
+          "latest_toc_utc": "2026-12-25T20:50:06.000Z",
+          "toe_age_seconds": 2857.073214909753,
+          "iodec": 244,
           "health": 0,
           "ura_m": 2.0,
-          "ephemeris_key": "I09:1482249024:224",
-          "record_count": 14
+          "ephemeris_key": "I09:1482267024:244",
+          "record_count": 17
         },
         {
           "prn": "I10",
@@ -268,52 +267,35 @@
           "flags": [
             "broadcast_gap"
           ],
-          "toc_utc": "2026-12-25T13:59:42.000Z",
-          "toe_utc": "2026-12-25T13:59:42.000Z",
-          "latest_toc_utc": "2026-12-25T13:59:42.000Z",
-          "toe_age_seconds": 9255.226313909807,
-          "iodec": 7,
+          "toc_utc": "2026-12-25T17:59:42.000Z",
+          "toe_utc": "2026-12-25T17:59:42.000Z",
+          "latest_toc_utc": "2026-12-25T17:59:42.000Z",
+          "toe_age_seconds": 13081.073214909778,
+          "iodec": 9,
           "health": 0,
           "ura_m": 2.0,
-          "ephemeris_key": "I10:1482242400:7",
+          "ephemeris_key": "I10:1482256800:9",
           "record_count": 2
-        },
-        {
-          "prn": "I11",
-          "usable_now": false,
-          "flags": [
-            "broadcast_gap",
-            "broadcast_ura_unavailable"
-          ],
-          "toc_utc": "2026-12-25T12:05:18.000Z",
-          "toe_utc": "2026-12-25T12:05:18.000Z",
-          "latest_toc_utc": "2026-12-25T12:05:18.000Z",
-          "toe_age_seconds": 16119.226313909818,
-          "iodec": 209,
-          "health": 0,
-          "ura_m": 8192.0,
-          "ephemeris_key": "I11:1482235536:209",
-          "record_count": 1
         },
         {
           "prn": "I12",
           "usable_now": true,
           "flags": [],
-          "toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_utc": "2026-12-25T15:50:06.000Z",
-          "latest_toc_utc": "2026-12-25T15:50:06.000Z",
-          "toe_age_seconds": 2631.226313909796,
-          "iodec": 224,
+          "toc_utc": "2026-12-25T19:50:06.000Z",
+          "toe_utc": "2026-12-25T19:50:06.000Z",
+          "latest_toc_utc": "2026-12-25T19:50:06.000Z",
+          "toe_age_seconds": 6457.073214909764,
+          "iodec": 240,
           "health": 0,
           "ura_m": 2.0,
-          "ephemeris_key": "I12:1482249024:224",
-          "record_count": 13
+          "ephemeris_key": "I12:1482263424:240",
+          "record_count": 9
         }
       ],
-      "satellites_present": 6,
+      "satellites_present": 5,
       "usable_satellites": 3,
-      "max_usable_toe_age_seconds": 2631.226313909796,
-      "median_usable_toe_age_seconds": 2631.226313909796,
+      "max_usable_toe_age_seconds": 6457.073214909764,
+      "median_usable_toe_age_seconds": 2857.073214909753,
       "validity_limit_seconds": 7200,
       "validity_basis": "Conservative analysis cutoff based on ISRO SPS ICD v1.1 section 6.2.1.3 nominal 2-hour update cadence; this is NOT an ICD fit-interval guarantee.",
       "validity_status": "analysis policy only; no independently confirmed ICD fit-interval guarantee",
@@ -344,18 +326,18 @@
         "GLGP": [
           -10782.0,
           0.0,
-          476118,
+          494118,
           2450
         ],
         "GLUT": [
           0.0,
           0.0,
-          61440,
+          589824,
           2450
         ],
         "GPUT": [
           -5.5879354477e-09,
-          -1.065814104e-14,
+          -1.154631946e-14,
           61440,
           2451
         ],
@@ -378,7 +360,6 @@
         "I06",
         "I09",
         "I10",
-        "I11",
         "I12"
       ]
     },
@@ -392,8 +373,8 @@
   "benchmark": {
     "mode": "retrospective controlled input-recency experiment",
     "availability_proven": false,
-    "forecast_origin_utc": "2026-12-25T15:30:00.000Z",
-    "validation_end_utc": "2026-12-25T16:30:00.000Z",
+    "forecast_origin_utc": "2026-12-25T20:35:00.000Z",
+    "validation_end_utc": "2026-12-25T21:35:00.000Z",
     "train_hours": 6,
     "holdout_hours": 1,
     "delayed_input_hours": 6,
@@ -409,33 +390,33 @@
         "models": {
           "fresh": {
             "status": "fitted",
-            "epoch_utc": "2026-12-25T15:30:00.000Z",
-            "train_start_utc": "2026-12-25T09:30:00.000Z",
-            "train_end_exclusive_utc": "2026-12-25T15:30:00.000Z",
-            "coverage_percent": 88.88888888888889,
+            "epoch_utc": "2026-12-25T20:35:00.000Z",
+            "train_start_utc": "2026-12-25T14:35:00.000Z",
+            "train_end_exclusive_utc": "2026-12-25T20:35:00.000Z",
+            "coverage_percent": 94.44444444444444,
             "fit": {
-              "epochs": 64,
-              "rms_km": 0.07911070132295864,
-              "mean_km": 0.06937137531790356,
-              "max_km": 0.18772245907275292,
-              "max_utc": "2026-12-25T10:10:00.000Z"
+              "epochs": 68,
+              "rms_km": 0.10686768905616076,
+              "mean_km": 0.09413088938046654,
+              "max_km": 0.24405309520812357,
+              "max_utc": "2026-12-25T20:30:00.000Z"
             },
             "optimizer": {
               "success": true,
               "message": "`xtol` termination condition is satisfied.",
               "nfev": 5,
-              "cost_km2": 0.20027209804193186,
-              "optimality": 0.014116054361490243,
+              "cost_km2": 0.38830390078294486,
+              "optimality": 0.019867872341137696,
               "jacobian_rank": 6,
-              "jacobian_condition": 26.16387292864765,
-              "initial_rms_km": 44.073172349937906,
+              "jacobian_condition": 25.54265834536775,
+              "initial_rms_km": 44.70129409067146,
               "parameters": [
-                0.377793591585511,
-                0.0009342134665377239,
-                0.001505639464382645,
-                -0.14051985879027562,
-                -0.2173253542277429,
-                0.00277018539019382
+                1.7122733944447766,
+                0.0009465436260981914,
+                0.0015018143047768552,
+                -0.14053359622828535,
+                -0.21731390174540405,
+                0.002754900555774846
               ],
               "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
               "bstar_fixed": 0,
@@ -446,14 +427,14 @@
               "sgp4_branch": "d",
               "velocity_scale_seconds": 0,
               "weighted_position_fit": false,
-              "residual_components": 192
+              "residual_components": 204
             },
             "validation": {
               "epochs": 13,
-              "rms_km": 0.20779482678459613,
-              "mean_km": 0.20478517572363716,
-              "max_km": 0.26108125627872597,
-              "max_utc": "2026-12-25T16:30:00.000Z"
+              "rms_km": 0.4889987046276481,
+              "mean_km": 0.4703787840849335,
+              "max_km": 0.6995770107967887,
+              "max_utc": "2026-12-25T21:35:00.000Z"
             }
           },
           "delayed": {
@@ -487,69 +468,34 @@
         "total_epochs": 13,
         "models": {
           "fresh": {
-            "status": "insufficient_training_coverage",
-            "coverage_percent": 76.38888888888889,
-            "epochs": 55
-          },
-          "delayed": {
-            "status": "insufficient_training_coverage",
-            "coverage_percent": 66.66666666666666,
-            "epochs": 48
-          }
-        },
-        "comparison": null,
-        "standard_gp": {
-          "metrics": {
-            "epochs": 13,
-            "rms_km": 1.5434168340988257,
-            "mean_km": 1.5433651992217994,
-            "max_km": 1.5697911353259035,
-            "max_utc": "2026-12-25T15:30:00.000Z"
-          },
-          "element_id": "13ee4e6b3f452cfe",
-          "snapshot_sha256": "18860b5d1bdf5a85d98733ac9727760ecc142c96a51a60ca16c7a3ae9e09aadf",
-          "epoch_utc": "2026-12-25T07:02:26.178Z",
-          "age_at_issue_hours": 8.459395040000002,
-          "received_before_issue": true
-        }
-      },
-      {
-        "prn": "I10",
-        "norad_id": 56759,
-        "name": "NVS-01 (IRNSS-1J)",
-        "orbit_class": "GEO",
-        "reference_epochs": 6,
-        "total_epochs": 13,
-        "models": {
-          "fresh": {
             "status": "fitted",
-            "epoch_utc": "2026-12-25T15:30:00.000Z",
-            "train_start_utc": "2026-12-25T09:30:00.000Z",
-            "train_end_exclusive_utc": "2026-12-25T15:30:00.000Z",
-            "coverage_percent": 91.66666666666666,
+            "epoch_utc": "2026-12-25T20:35:00.000Z",
+            "train_start_utc": "2026-12-25T14:35:00.000Z",
+            "train_end_exclusive_utc": "2026-12-25T20:35:00.000Z",
+            "coverage_percent": 90.27777777777779,
             "fit": {
-              "epochs": 66,
-              "rms_km": 0.10937574187642791,
-              "mean_km": 0.09499645979634912,
-              "max_km": 0.23583735413978274,
-              "max_utc": "2026-12-25T15:25:00.000Z"
+              "epochs": 65,
+              "rms_km": 0.1605846448845189,
+              "mean_km": 0.14073110709338035,
+              "max_km": 0.3377856092433751,
+              "max_utc": "2026-12-25T15:10:00.000Z"
             },
             "optimizer": {
               "success": true,
-              "message": "`xtol` termination condition is satisfied.",
-              "nfev": 4,
-              "cost_km2": 0.3947807460636266,
-              "optimality": 0.041358446545095476,
+              "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+              "nfev": 5,
+              "cost_km2": 0.8380914156123288,
+              "optimality": 0.02052831452776249,
               "jacobian_rank": 6,
-              "jacobian_condition": 24.928201743222488,
-              "initial_rms_km": 15.000821951790147,
+              "jacobian_condition": 26.267437010303805,
+              "initial_rms_km": 16.060806281175662,
               "parameters": [
-                1.6787831656567214,
-                -1.05453855687085e-05,
-                -0.0009620486615153498,
-                -0.008774012909416406,
-                -0.012267514726915521,
-                0.0027396130939209094
+                1.7140308877493229,
+                -0.0005975297087528598,
+                -0.0021076858286978753,
+                0.08258925422148265,
+                0.2429981247981081,
+                0.0026849752872740566
               ],
               "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
               "bstar_fixed": 0,
@@ -560,14 +506,14 @@
               "sgp4_branch": "d",
               "velocity_scale_seconds": 0,
               "weighted_position_fit": false,
-              "residual_components": 198
+              "residual_components": 195
             },
             "validation": {
-              "epochs": 6,
-              "rms_km": 0.31752797084471135,
-              "mean_km": 0.3149792097033361,
-              "max_km": 0.37488231518782494,
-              "max_utc": "2026-12-25T15:55:00.000Z"
+              "epochs": 13,
+              "rms_km": 0.5461922333003623,
+              "mean_km": 0.5340467097920926,
+              "max_km": 0.7202911644612131,
+              "max_utc": "2026-12-25T21:35:00.000Z"
             }
           },
           "delayed": {
@@ -577,34 +523,70 @@
           }
         },
         "comparison": null,
-        "reason": "insufficient_common_holdout_coverage",
         "standard_gp": {
           "metrics": {
-            "epochs": 6,
-            "rms_km": 1.3753910498514368,
-            "mean_km": 1.3746873564421165,
-            "max_km": 1.4382242973834332,
-            "max_utc": "2026-12-25T15:30:00.000Z"
+            "epochs": 13,
+            "rms_km": 0.9440669046666001,
+            "mean_km": 0.935835512697984,
+            "max_km": 1.137375044625807,
+            "max_utc": "2026-12-25T20:35:00.000Z"
           },
-          "element_id": "8022ae08b8cea1b6",
+          "element_id": "13ee4e6b3f452cfe",
           "snapshot_sha256": "18860b5d1bdf5a85d98733ac9727760ecc142c96a51a60ca16c7a3ae9e09aadf",
-          "epoch_utc": "2026-12-25T04:59:04.569Z",
-          "age_at_issue_hours": 10.515397520000002,
+          "epoch_utc": "2026-12-25T07:02:26.178Z",
+          "age_at_issue_hours": 13.54272837333333,
           "received_before_issue": true
         }
       },
       {
-        "prn": "I11",
-        "norad_id": 101228,
-        "name": "NVS-03 (IRNSS-1L)",
-        "orbit_class": "IGSO",
+        "prn": "I10",
+        "norad_id": 56759,
+        "name": "NVS-01 (IRNSS-1J)",
+        "orbit_class": "GEO",
         "reference_epochs": 0,
         "total_epochs": 13,
         "models": {
           "fresh": {
-            "status": "insufficient_training_coverage",
-            "coverage_percent": 0.0,
-            "epochs": 0
+            "status": "fitted",
+            "epoch_utc": "2026-12-25T20:35:00.000Z",
+            "train_start_utc": "2026-12-25T14:35:00.000Z",
+            "train_end_exclusive_utc": "2026-12-25T20:35:00.000Z",
+            "coverage_percent": 90.27777777777779,
+            "fit": {
+              "epochs": 65,
+              "rms_km": 0.11446242006131135,
+              "mean_km": 0.10075372047625578,
+              "max_km": 0.24024744278096066,
+              "max_utc": "2026-12-25T19:55:00.000Z"
+            },
+            "optimizer": {
+              "success": true,
+              "message": "`xtol` termination condition is satisfied.",
+              "nfev": 4,
+              "cost_km2": 0.42580348220449304,
+              "optimality": 0.017151646387697537,
+              "jacobian_rank": 6,
+              "jacobian_condition": 27.42540709435592,
+              "initial_rms_km": 16.783435498731855,
+              "parameters": [
+                3.0131121365011055,
+                1.698000834935658e-05,
+                -0.0009097977254402133,
+                -0.008772866730109675,
+                -0.01225802623364104,
+                0.0026614095412527093
+              ],
+              "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
+              "bstar_fixed": 0,
+              "mean_motion_derivatives_fixed": [
+                0,
+                0
+              ],
+              "sgp4_branch": "d",
+              "velocity_scale_seconds": 0,
+              "weighted_position_fit": false,
+              "residual_components": 195
+            }
           },
           "delayed": {
             "status": "insufficient_training_coverage",
@@ -636,14 +618,14 @@
   },
   "inputs": {
     "rinex": {
-      "sha256": "6e7e299a9fcde11f4b4c6af87273df48234a8612b2a574464fe1f4d39bcc6723",
-      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/6e7e299a9fcde11f4b4c6af87273df48234a8612b2a574464fe1f4d39bcc6723.rnx.gz",
+      "sha256": "734d1f446a9cf57b78ce9bfd924b13f9754855aa07467fd05afc7208a2b7d9c3",
+      "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/734d1f446a9cf57b78ce9bfd924b13f9754855aa07467fd05afc7208a2b7d9c3.rnx.gz",
       "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/359/BRDC00WRD_R_20263590000_01D_MN.rnx.gz",
-      "retrieved_at": "2026-12-25T16:33:57.146688+00:00",
+      "retrieved_at": "2026-12-25T21:37:43.005534+00:00",
       "http_status": 200,
-      "http_etag": "\"41307-6637790fef58b\"",
-      "server_last_modified": "Fri, 25 Dec 2026 16:10:45 GMT",
-      "first_received_at": "2026-12-25T16:33:57.145987+00:00"
+      "http_etag": "\"3f3d1-6637bc169e1f2\"",
+      "server_last_modified": "Fri, 25 Dec 2026 21:10:37 GMT",
+      "first_received_at": "2026-12-25T21:37:43.004839+00:00"
     },
     "historical_rinex": [
       {
@@ -1474,7 +1456,7 @@
       "http_etag": null,
       "server_last_modified": "Thu, 24 Dec 2026 17:54:12 GMT",
       "first_received_at": "2026-12-24T21:33:59.531190+00:00",
-      "validated_at": "2026-12-25T16:33:58.900057+00:00",
+      "validated_at": "2026-12-25T21:37:45.253050+00:00",
       "not_modified": true
     },
     "leaps": {
@@ -1486,7 +1468,7 @@
       "http_etag": "\"548-655ec8d416c41\"",
       "server_last_modified": "Mon, 06 Jul 2026 07:52:10 GMT",
       "first_received_at": "2026-11-28T18:30:41.060339+00:00",
-      "validated_at": "2026-12-25T16:33:59.398764+00:00",
+      "validated_at": "2026-12-25T21:37:45.889819+00:00",
       "not_modified": true
     }
   },
@@ -1614,5 +1596,5 @@
     "scipy": "1.15.2",
     "requests": "2.32.3"
   },
-  "run_id": "20261225T163359486029Z-6e7e299a9f"
+  "run_id": "20261225T213745962353Z-734d1f446a"
 }
