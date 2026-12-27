@@ -27,10 +27,10 @@
       }
     }
   },
-  "train_start_utc": "2026-12-25T00:00:00.000Z",
-  "train_end_exclusive_utc": "2026-12-25T18:00:00.000Z",
-  "validation_start_utc": "2026-12-25T18:00:00.000Z",
-  "validation_end_exclusive_utc": "2026-12-26T00:00:00.000Z",
+  "train_start_utc": "2026-12-26T00:00:00.000Z",
+  "train_end_exclusive_utc": "2026-12-26T18:00:00.000Z",
+  "validation_start_utc": "2026-12-26T18:00:00.000Z",
+  "validation_end_exclusive_utc": "2026-12-27T00:00:00.000Z",
   "initialization": "broadcast TEME position/velocity from training arc; GP used for catalogue metadata only",
   "satellites": [
     {
@@ -60,23 +60,21 @@
       "norad_id": 43286,
       "name": "IRNSS-1I",
       "orbit_class": "IGSO",
-      "status": "Rejected",
-      "reasons": [
-        "holdout_rms_gate"
-      ],
+      "status": "Accepted",
+      "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.8154602240112582,
-        "mean_km": 0.752502631926091,
-        "max_km": 2.2677166063836562,
-        "max_utc": "2026-12-25T00:00:00.000Z"
+        "rms_km": 0.8375477638163056,
+        "mean_km": 0.7697761059238354,
+        "max_km": 2.327203948479117,
+        "max_utc": "2026-12-26T00:00:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 5.1429269900409595,
-        "mean_km": 4.5470890574455565,
-        "max_km": 8.655388247630164,
-        "max_utc": "2026-12-25T23:55:00.000Z"
+        "rms_km": 3.438107663929888,
+        "mean_km": 2.93260504546414,
+        "max_km": 6.293530027730054,
+        "max_utc": "2026-12-26T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -92,18 +90,18 @@
         "success": true,
         "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
         "nfev": 4,
-        "cost_km2": 71.81734071000507,
-        "optimality": 0.12555530694244874,
+        "cost_km2": 75.76051572075896,
+        "optimality": 0.2627944719361006,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.585480308371242,
-        "initial_rms_km": 23.33040843349412,
+        "jacobian_condition": 11.584929280400887,
+        "initial_rms_km": 22.93105935792695,
         "parameters": [
-          -3.689146880218893,
-          -0.0005413036145937041,
-          -0.0021434656522073604,
-          0.08252646379062656,
-          0.24300037759996734,
-          0.002646626879405197
+          -3.672272738833583,
+          -0.0005230919775035994,
+          -0.002125207701804867,
+          0.08260094806985753,
+          0.24299653928175735,
+          0.0026581161294154136
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -116,7 +114,7 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-25T00:00:00.000Z",
+      "epoch_utc": "2026-12-26T00:00:00.000Z",
       "export_roundtrip_max_km": 0.0
     },
     {
@@ -128,17 +126,17 @@
       "reasons": [],
       "fit": {
         "epochs": 216,
-        "rms_km": 0.8328382616960042,
-        "mean_km": 0.7791265925580629,
-        "max_km": 2.085030614283871,
-        "max_utc": "2026-12-25T00:00:00.000Z"
+        "rms_km": 0.845577153059919,
+        "mean_km": 0.8024198377174793,
+        "max_km": 1.8881328888795692,
+        "max_utc": "2026-12-26T00:00:00.000Z"
       },
       "holdout": {
         "epochs": 72,
-        "rms_km": 3.215644485117858,
-        "mean_km": 2.8481959070140386,
-        "max_km": 5.764465779614391,
-        "max_utc": "2026-12-25T23:55:00.000Z"
+        "rms_km": 1.9772389308580391,
+        "mean_km": 1.9288507872651732,
+        "max_km": 3.0133753911889634,
+        "max_utc": "2026-12-26T23:55:00.000Z"
       },
       "fit_coverage_percent": 100.0,
       "holdout_coverage_percent": 100.0,
@@ -154,18 +152,18 @@
         "success": true,
         "message": "`xtol` termination condition is satisfied.",
         "nfev": 4,
-        "cost_km2": 74.91091357564078,
-        "optimality": 0.8566935090018287,
+        "cost_km2": 77.22007795190711,
+        "optimality": 0.7311835563552632,
         "jacobian_rank": 6,
-        "jacobian_condition": 11.429300612951874,
-        "initial_rms_km": 16.81282848325168,
+        "jacobian_condition": 11.429551272539332,
+        "initial_rms_km": 17.028747991648842,
         "parameters": [
-          -2.3903705420894297,
-          1.2215923048368853e-05,
-          -0.0009736473173163668,
-          -0.008775966740537098,
-          -0.012278456342879395,
-          0.002743439884538672
+          -2.3731076280105854,
+          2.945766193353505e-05,
+          -0.0009752069345762189,
+          -0.008781648410682926,
+          -0.012248384830194064,
+          0.00272771760848459
         ],
         "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
         "bstar_fixed": 0,
@@ -178,12 +176,12 @@
         "weighted_position_fit": false,
         "residual_components": 648
       },
-      "epoch_utc": "2026-12-25T00:00:00.000Z",
+      "epoch_utc": "2026-12-26T00:00:00.000Z",
       "export_roundtrip_max_km": 0.0
     }
   ],
-  "accepted_count": 1,
-  "rejected_count": 2,
+  "accepted_count": 2,
+  "rejected_count": 1,
   "limitations": [
     "Experimental engineering thresholds are not calibrated accuracy limits.",
     "Holdout epochs are later and excluded from the optimization; both arcs still share broadcast system/model biases.",
@@ -192,7 +190,7 @@
     "Published elements reproduce a broadcast trajectory; they are not independent truth or CelesTrak products."
   ],
   "input_hashes": {
-    "rinex": "175be419b1c6109d89f9fb84b5771f5d8e5f21b73c64120cecc07b664b7e271e",
+    "rinex": "1d6a3f60f7d6a41e419702e616ee202696b4902dff11e000ea52b89ca9a6eef5",
     "eop": "71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d",
     "leaps": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
   },
