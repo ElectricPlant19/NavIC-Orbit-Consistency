@@ -1,18 +1,18 @@
 # Current-day NavIC acquisition and recency experiment
 
-Run `20261228T204917070010Z-253ae7811c` · generated 2026-12-28T20:49:17.070010+00:00
+Run `20261229T034238158535Z-516c0dd8d6` · generated 2026-12-29T03:42:38.158535+00:00
 
-Selected source: https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/362/BRDC00WRD_R_20263620000_01D_MN.rnx.gz
-SHA-256: `253ae7811c4669ea0e7fdfed2a9a70616b001031c669f9ec1896a8ec6a13f85c`. First received: 2026-12-28T20:49:14.863357+00:00.
-Server Last-Modified: Mon, 28 Dec 2026 20:10:35 GMT. HTTP status: 200.
-3 of 4 present satellites usable at the acquisition check time.
+Selected source: https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/363/BRDC00WRD_R_20263630000_01D_MN.rnx.gz
+SHA-256: `516c0dd8d61b6998cbe9ead06499bc6ba7062f88b722f33dca7b00acb4cb4978`. First received: 2026-12-29T03:42:31.858654+00:00.
+Server Last-Modified: Tue, 29 Dec 2026 03:10:38 GMT. HTTP status: 200.
+4 of 4 present satellites usable at the acquisition check time.
 
 | PRN | Selected toe UTC | Age minutes | Health | URA m | Assessment |
 |---|---|---|---|---|---|
-| I02 | 2026-12-28T19:50:06.000Z | 59.1 | 0 | 2.0 | Usable under analysis policy |
-| I09 | 2026-12-28T19:59:42.000Z | 49.5 | 0 | 2.0 | Usable under analysis policy |
-| I10 | 2026-12-28T17:59:42.000Z | 169.5 | 0 | 2.0 | broadcast_gap |
-| I12 | 2026-12-28T19:50:06.000Z | 59.1 | 0 | 2.0 | Usable under analysis policy |
+| I02 | 2026-12-29T02:50:06.000Z | 52.4 | 0 | 2.0 | Usable under analysis policy |
+| I09 | 2026-12-29T01:59:42.000Z | 102.8 | 0 | 2.0 | Usable under analysis policy |
+| I10 | 2026-12-29T01:59:42.000Z | 102.8 | 0 | 2.0 | Usable under analysis policy |
+| I12 | 2026-12-29T02:50:06.000Z | 52.4 | 0 | 2.0 | Usable under analysis policy |
 
 ## Validity and freshness
 
@@ -22,14 +22,14 @@ The filename and HTTP modification time do not establish ephemeris freshness. Re
 
 Broadcast agreement only. Current file receipt occurred after the retrospective forecast origin; this is not a verified live forecast or an absolute accuracy assessment.
 
-Forecast origin: 2026-12-28T19:45:00.000Z. Common evaluation ends: 2026-12-28T20:45:00.000Z.
+Forecast origin: 2026-12-29T02:40:00.000Z. Common evaluation ends: 2026-12-29T03:40:00.000Z.
 The fresh and delayed cohorts use the same 6-hour training length, optimizer and sampling; the delayed cohort's inputs stop 6 hours earlier. Each model is fitted at its own issue epoch and compared over identical later physical epochs. Training excludes records with toc after its cutoff. This controls numerical time leakage, but toc is not a transmission timestamp: the current file was obtained after the retrospective origin, so actual past availability is **unproven**. This is not a live forecast. Standard GP is frozen at the origin and included only when its snapshot receipt and element epoch both precede the origin.
 
 | PRN | Reference epochs | Fresh model holdout RMS km | Delayed model holdout RMS km | Eligible standard GP RMS km | Reduction vs delayed |
 |---|---|---|---|---|---|
-| I02 | 13 | 0.0689 | — | — | not comparable |
-| I09 | 13 | 0.4039 | — | 1.1988 | not comparable |
-| I10 | 3 | 0.2017 | — | 1.3338 | not comparable |
+| I02 | 13 | 0.2789 | 1.3478 | — | 79.3% |
+| I09 | 13 | 0.1410 | — | — | not comparable |
+| I10 | 13 | 0.5382 | — | — | not comparable |
 | I12 | 13 | — | — | — | not comparable |
 
 These RMS values describe disagreement with valid broadcast trajectories, not absolute accuracy. The cohorts isolate an input-recency scenario; they do not prove universal improvement, calibrated uncertainty or future release validity. Preserve multiple dated snapshots for genuinely prospective validation. Benchmark OMMs are research artifacts and do not replace the daily accepted-model product.
