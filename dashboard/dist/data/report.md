@@ -1,26 +1,30 @@
 # NavIC orbit consistency assessment
 
-Run `2026-12-27-I-336be0e2edf9` · UTC date 2026-12-27 · schema 1.0.0
+Run `2026-12-28-I-94043938f62c` · UTC date 2026-12-28 · schema 1.0.0
 
 ## Findings
 
-1 satellites present in supported RINEX records; 0 compared.
+3 satellites present in supported RINEX records; 0 compared.
 Mean satellite RMS: — km. Worst RMS: none.
-1 satellites require review. Missing/invalid epochs remain gaps and do not enter residual statistics.
+3 satellites require review. Missing/invalid epochs remain gaps and do not enter residual statistics.
 
 | PRN | NORAD | Name | Orbit | Paired/total | RMS km | Mean km | Max km | Time of max UTC | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | I02 | 39635 | IRNSS-1B | IGSO | 0/1440 | — | — | — | — | Review |
+| I09 | 43286 | IRNSS-1I | IGSO | 0/1440 | — | — | — | — | Review |
+| I10 | 56759 | NVS-01 (IRNSS-1J) | GEO | 0/1440 | — | — | — | — | Review |
 
 ## Experimental broadcast-derived SGP4 generator
 
-**0 accepted models; 1 rejected.** This independently generated NAVIC-BROADCAST-FIT product is not CelesTrak SupGP. It fits a model to broadcast trajectories; the broadcast-vs-CelesTrak comparison above remains separate.
+**0 accepted models; 3 rejected.** This independently generated NAVIC-BROADCAST-FIT product is not CelesTrak SupGP. It fits a model to broadcast trajectories; the broadcast-vs-CelesTrak comparison above remains separate.
 
 | PRN | Fit RMS km | Held-out RMS km | Held-out max km | Export status | Reason |
 |---|---|---|---|---|---|
-| I02 | — | — | — | Rejected | identity_geometry_unconfirmed, insufficient_fit_coverage, insufficient_holdout_coverage |
+| I02 | — | — | — | Rejected | identity_geometry_unconfirmed |
+| I09 | — | — | — | Rejected | identity_geometry_unconfirmed |
+| I10 | — | — | — | Rejected | identity_geometry_unconfirmed |
 
-Targets are sampled every 300 seconds. Training spans 2026-12-27T00:00:00.000Z through (excluding) 2026-12-27T18:00:00.000Z; held-out validation spans 2026-12-27T18:00:00.000Z through (excluding) 2026-12-28T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
+Targets are sampled every 300 seconds. Training spans 2026-12-28T00:00:00.000Z through (excluding) 2026-12-28T18:00:00.000Z; held-out validation spans 2026-12-28T18:00:00.000Z through (excluding) 2026-12-29T00:00:00.000Z. Held-out epochs never enter the optimizer. Both arcs still share broadcast biases, and this retrospective test does not establish live forecast accuracy.
 
 The optimizer varies six nonsingular prograde mean-element coordinates (mean longitude, eccentricity vector, inclination vector, log mean motion), evaluated through SGP4/SDP4 with WGS72. Initialization comes from a training-arc broadcast TEME position/velocity; existing GP data supply catalogue identifiers only. This is a numerical mean-element fit, not a direct reuse of osculating Kepler elements. BSTAR and mean-motion derivatives are fixed at zero. Training records with toc after the split are excluded. Invalid broadcast data remain gaps. The fitted elements are frozen before the later arc is evaluated.
 
@@ -63,8 +67,9 @@ Optional SP3 is interpolated locally without extrapolation and includes its decl
 
 - GPS/SP3 diagnostic passed: 1.889 m RMS on 19370 paired epochs
 - I02 catalogue identity is IRNSS-1B / NORAD 39635 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted
+- I09 catalogue identity is IRNSS-1I / NORAD 43286 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted
+- I10 catalogue identity is NVS-01 (IRNSS-1J) / NORAD 56759 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted
 - IERS predicted EOP values used for part of this window
-- IRUT fractional time correction unavailable: nominal IRN=GPS assumed
 - Thresholds are provisional; baseline calibration required
 
 ## Primary references

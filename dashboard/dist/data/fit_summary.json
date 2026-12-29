@@ -27,10 +27,10 @@
       }
     }
   },
-  "train_start_utc": "2026-12-27T00:00:00.000Z",
-  "train_end_exclusive_utc": "2026-12-27T18:00:00.000Z",
-  "validation_start_utc": "2026-12-27T18:00:00.000Z",
-  "validation_end_exclusive_utc": "2026-12-28T00:00:00.000Z",
+  "train_start_utc": "2026-12-28T00:00:00.000Z",
+  "train_end_exclusive_utc": "2026-12-28T18:00:00.000Z",
+  "validation_start_utc": "2026-12-28T18:00:00.000Z",
+  "validation_end_exclusive_utc": "2026-12-29T00:00:00.000Z",
   "initialization": "broadcast TEME position/velocity from training arc; GP used for catalogue metadata only",
   "satellites": [
     {
@@ -40,19 +40,59 @@
       "orbit_class": "IGSO",
       "status": "Rejected",
       "reasons": [
-        "identity_geometry_unconfirmed",
-        "insufficient_fit_coverage",
-        "insufficient_holdout_coverage"
+        "identity_geometry_unconfirmed"
       ],
       "fit": null,
       "holdout": null,
-      "fit_coverage_percent": 43.05555555555556,
-      "holdout_coverage_percent": 0.0,
-      "fit_epochs": 93,
-      "holdout_epochs": 0,
-      "input_gap_flags": {
-        "broadcast_gap": 195
-      },
+      "fit_coverage_percent": 100.0,
+      "holdout_coverage_percent": 100.0,
+      "fit_epochs": 216,
+      "holdout_epochs": 72,
+      "input_gap_flags": {},
+      "thresholds": {
+        "fit_rms_km": 1,
+        "validation_rms_km": 5,
+        "validation_max_km": 10
+      }
+    },
+    {
+      "prn": "I09",
+      "norad_id": 43286,
+      "name": "IRNSS-1I",
+      "orbit_class": "IGSO",
+      "status": "Rejected",
+      "reasons": [
+        "identity_geometry_unconfirmed"
+      ],
+      "fit": null,
+      "holdout": null,
+      "fit_coverage_percent": 100.0,
+      "holdout_coverage_percent": 100.0,
+      "fit_epochs": 216,
+      "holdout_epochs": 72,
+      "input_gap_flags": {},
+      "thresholds": {
+        "fit_rms_km": 1,
+        "validation_rms_km": 5,
+        "validation_max_km": 10
+      }
+    },
+    {
+      "prn": "I10",
+      "norad_id": 56759,
+      "name": "NVS-01 (IRNSS-1J)",
+      "orbit_class": "GEO",
+      "status": "Rejected",
+      "reasons": [
+        "identity_geometry_unconfirmed"
+      ],
+      "fit": null,
+      "holdout": null,
+      "fit_coverage_percent": 100.0,
+      "holdout_coverage_percent": 100.0,
+      "fit_epochs": 216,
+      "holdout_epochs": 72,
+      "input_gap_flags": {},
       "thresholds": {
         "fit_rms_km": 1,
         "validation_rms_km": 5,
@@ -61,7 +101,7 @@
     }
   ],
   "accepted_count": 0,
-  "rejected_count": 1,
+  "rejected_count": 3,
   "limitations": [
     "Experimental engineering thresholds are not calibrated accuracy limits.",
     "Holdout epochs are later and excluded from the optimization; both arcs still share broadcast system/model biases.",
@@ -70,7 +110,7 @@
     "Published elements reproduce a broadcast trajectory; they are not independent truth or CelesTrak products."
   ],
   "input_hashes": {
-    "rinex": "74775fa7f848048437bfea56f3225c4c8b08cfe8d2da2dd70ab1c87b7c6ef6ab",
+    "rinex": "0e4cb80068c386d6f92d9727dab6622c3469ef29ff76baf199e4279a84e2db3b",
     "eop": "71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d",
     "leaps": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
   },

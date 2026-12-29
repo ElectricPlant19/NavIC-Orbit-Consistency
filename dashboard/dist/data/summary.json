@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "run_id": "2026-12-27-I-336be0e2edf9",
-  "day": "2026-12-27",
-  "generated_at": "2026-12-28T17:17:56.481980+00:00",
+  "run_id": "2026-12-28-I-94043938f62c",
+  "day": "2026-12-28",
+  "generated_at": "2026-12-29T15:29:17.304271+00:00",
   "kind": "observed",
   "assessment": "consistency, not accuracy",
   "config": {
@@ -121,12 +121,12 @@
     }
   },
   "fleet": {
-    "satellites_present": 1,
+    "satellites_present": 3,
     "satellites_compared": 0,
     "valid_epochs": 0,
     "mean_satellite_rms_km": null,
     "worst_satellite": null,
-    "review_count": 1
+    "review_count": 3
   },
   "satellites": [
     {
@@ -142,61 +142,61 @@
       },
       "geometric_confirmation": "failed or insufficient evidence",
       "orbit_class": "IGSO",
-      "inclination_deg": 29.00471501983654,
+      "inclination_deg": 29.00292125065149,
       "confirmed": false,
       "margin_km": null,
       "candidates": [
         {
           "norad_id": 101228,
-          "max_test_km": 39077.92329973721,
+          "max_test_km": 39044.19172147845,
           "test_epochs": [
             {
-              "utc": "2026-12-27T04:00:00.000Z",
-              "separation_km": 39077.92329973721,
-              "gp_element_id": "33c81bc5a709c553",
-              "gp_age_hours": 0.9403240000000004,
+              "utc": "2026-12-28T03:00:00.000Z",
+              "separation_km": 39044.19172147845,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 0.006353759999999653,
               "name": "NVS-03 (IRNSS-1L)"
             },
             {
-              "utc": "2026-12-27T06:00:00.000Z",
-              "separation_km": 38970.89386382874,
-              "gp_element_id": "33c81bc5a709c553",
-              "gp_age_hours": 2.940324,
+              "utc": "2026-12-28T13:00:00.000Z",
+              "separation_km": 38882.4666930411,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 10.006353760000001,
               "name": "NVS-03 (IRNSS-1L)"
             },
             {
-              "utc": "2026-12-27T08:00:00.000Z",
-              "separation_km": 38756.94251968394,
-              "gp_element_id": "33c81bc5a709c553",
-              "gp_age_hours": 4.9403239999999995,
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 38674.60484247853,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 20.00635376,
               "name": "NVS-03 (IRNSS-1L)"
             }
           ]
         },
         {
-          "norad_id": 41469,
-          "max_test_km": 56246.99043906191,
+          "norad_id": 41241,
+          "max_test_km": 53663.68514830742,
           "test_epochs": [
             {
-              "utc": "2026-12-27T05:00:00.000Z",
-              "separation_km": 56246.99043906191,
-              "gp_element_id": "06157b01c0513fb8",
-              "gp_age_hours": 0.2433274399999981,
-              "name": "IRNSS-1G"
+              "utc": "2026-12-28T14:00:00.000Z",
+              "separation_km": 39628.174387836,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 0.34171927999999685,
+              "name": "IRNSS-1E"
             },
             {
-              "utc": "2026-12-27T07:00:00.000Z",
-              "separation_km": 54132.14301858367,
-              "gp_element_id": "06157b01c0513fb8",
-              "gp_age_hours": 2.243327439999999,
-              "name": "IRNSS-1G"
+              "utc": "2026-12-28T19:00:00.000Z",
+              "separation_km": 47324.3876585974,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 5.341719279999998,
+              "name": "IRNSS-1E"
             },
             {
-              "utc": "2026-12-27T08:00:00.000Z",
-              "separation_km": 53492.949167912055,
-              "gp_element_id": "06157b01c0513fb8",
-              "gp_age_hours": 3.243327439999998,
-              "name": "IRNSS-1G"
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 53663.68514830742,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 9.34171928,
+              "name": "IRNSS-1E"
             }
           ]
         }
@@ -220,13 +220,211 @@
       },
       "status": "Review",
       "reasons": [
-        "broadcast_gap",
         "gp_stale",
         "identity_geometry_unconfirmed",
         "incomplete_coverage"
       ],
       "flag_counts": {
-        "broadcast_gap": 975,
+        "identity_geometry_unconfirmed": 1440,
+        "gp_stale": 1440
+      }
+    },
+    {
+      "prn": "I09",
+      "norad_id": 43286,
+      "name": "IRNSS-1I",
+      "catalogue_identity": {
+        "norad_id": 43286,
+        "name": "IRNSS-1I",
+        "orbit_class": "IGSO",
+        "object_id": "2018-035A",
+        "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+      },
+      "geometric_confirmation": "failed or insufficient evidence",
+      "orbit_class": "IGSO",
+      "inclination_deg": 28.81835911888642,
+      "confirmed": false,
+      "margin_km": null,
+      "candidates": [
+        {
+          "norad_id": 41241,
+          "max_test_km": 41665.56293930536,
+          "test_epochs": [
+            {
+              "utc": "2026-12-28T14:00:00.000Z",
+              "separation_km": 41231.22061333042,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 0.34171927999999685,
+              "name": "IRNSS-1E"
+            },
+            {
+              "utc": "2026-12-28T19:00:00.000Z",
+              "separation_km": 41665.56293930536,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 5.341719279999998,
+              "name": "IRNSS-1E"
+            },
+            {
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 41331.401879487676,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 9.34171928,
+              "name": "IRNSS-1E"
+            }
+          ]
+        },
+        {
+          "norad_id": 101228,
+          "max_test_km": 54295.424928337656,
+          "test_epochs": [
+            {
+              "utc": "2026-12-28T03:00:00.000Z",
+              "separation_km": 39958.14207796849,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 0.006353759999999653,
+              "name": "NVS-03 (IRNSS-1L)"
+            },
+            {
+              "utc": "2026-12-28T13:00:00.000Z",
+              "separation_km": 49026.13052242717,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 10.006353760000001,
+              "name": "NVS-03 (IRNSS-1L)"
+            },
+            {
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 54295.424928337656,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 20.00635376,
+              "name": "NVS-03 (IRNSS-1L)"
+            }
+          ]
+        }
+      ],
+      "method": "all-to-all geometric confirmation; no numbering assumptions",
+      "valid_epochs": 0,
+      "total_epochs": 1440,
+      "coverage_percent": 0.0,
+      "rms_km": null,
+      "mean_km": null,
+      "max_km": null,
+      "max_utc": null,
+      "rtn_rms_km": null,
+      "max_gp_age_hours": null,
+      "age_trend": null,
+      "age_bins": [],
+      "thresholds": {
+        "rms_km": 8,
+        "max_km": 20,
+        "jump_km": 5
+      },
+      "status": "Review",
+      "reasons": [
+        "gp_stale",
+        "identity_geometry_unconfirmed",
+        "incomplete_coverage"
+      ],
+      "flag_counts": {
+        "identity_geometry_unconfirmed": 1440,
+        "gp_stale": 1440
+      }
+    },
+    {
+      "prn": "I10",
+      "norad_id": 56759,
+      "name": "NVS-01 (IRNSS-1J)",
+      "catalogue_identity": {
+        "norad_id": 56759,
+        "name": "NVS-01 (IRNSS-1J)",
+        "orbit_class": "GEO",
+        "object_id": "2023-076A",
+        "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+      },
+      "geometric_confirmation": "failed or insufficient evidence",
+      "orbit_class": "GEO",
+      "inclination_deg": 1.7050523590294286,
+      "confirmed": false,
+      "margin_km": null,
+      "candidates": [
+        {
+          "norad_id": 101228,
+          "max_test_km": 20393.84630775156,
+          "test_epochs": [
+            {
+              "utc": "2026-12-28T03:00:00.000Z",
+              "separation_km": 13094.770969653016,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 0.006353759999999653,
+              "name": "NVS-03 (IRNSS-1L)"
+            },
+            {
+              "utc": "2026-12-28T13:00:00.000Z",
+              "separation_km": 14969.102122069828,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 10.006353760000001,
+              "name": "NVS-03 (IRNSS-1L)"
+            },
+            {
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 20393.84630775156,
+              "gp_element_id": "c7831c8fbc238724",
+              "gp_age_hours": 20.00635376,
+              "name": "NVS-03 (IRNSS-1L)"
+            }
+          ]
+        },
+        {
+          "norad_id": 41241,
+          "max_test_km": 28452.603970147986,
+          "test_epochs": [
+            {
+              "utc": "2026-12-28T14:00:00.000Z",
+              "separation_km": 13325.631160773604,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 0.34171927999999685,
+              "name": "IRNSS-1E"
+            },
+            {
+              "utc": "2026-12-28T19:00:00.000Z",
+              "separation_km": 28452.603970147986,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 5.341719279999998,
+              "name": "IRNSS-1E"
+            },
+            {
+              "utc": "2026-12-28T23:00:00.000Z",
+              "separation_km": 18940.666272929113,
+              "gp_element_id": "b52319ad6a2e4e4b",
+              "gp_age_hours": 9.34171928,
+              "name": "IRNSS-1E"
+            }
+          ]
+        }
+      ],
+      "method": "all-to-all geometric confirmation; no numbering assumptions",
+      "valid_epochs": 0,
+      "total_epochs": 1440,
+      "coverage_percent": 0.0,
+      "rms_km": null,
+      "mean_km": null,
+      "max_km": null,
+      "max_utc": null,
+      "rtn_rms_km": null,
+      "max_gp_age_hours": null,
+      "age_trend": null,
+      "age_bins": [],
+      "thresholds": {
+        "rms_km": 5,
+        "max_km": 15,
+        "jump_km": 3
+      },
+      "status": "Review",
+      "reasons": [
+        "gp_stale",
+        "identity_geometry_unconfirmed",
+        "incomplete_coverage"
+      ],
+      "flag_counts": {
         "identity_geometry_unconfirmed": 1440,
         "gp_stale": 1440
       }
@@ -235,21 +433,22 @@
   "notes": [
     "GPS/SP3 diagnostic passed: 1.889 m RMS on 19370 paired epochs",
     "I02 catalogue identity is IRNSS-1B / NORAD 39635 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted",
+    "I09 catalogue identity is IRNSS-1I / NORAD 43286 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted",
+    "I10 catalogue identity is NVS-01 (IRNSS-1J) / NORAD 56759 (declared); geometric confirmation failed or lacked evidence, so no residual is accepted",
     "IERS predicted EOP values used for part of this window",
-    "IRUT fractional time correction unavailable: nominal IRN=GPS assumed",
     "Thresholds are provisional; baseline calibration required"
   ],
   "manifest": {
     "inputs": {
       "rinex": {
-        "sha256": "74775fa7f848048437bfea56f3225c4c8b08cfe8d2da2dd70ab1c87b7c6ef6ab",
-        "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/74775fa7f848048437bfea56f3225c4c8b08cfe8d2da2dd70ab1c87b7c6ef6ab.rnx.gz",
-        "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/361/BRDC00IGS_R_20263610000_01D_MN.rnx.gz",
-        "retrieved_at": "2026-12-28T17:17:51.926958+00:00",
+        "sha256": "0e4cb80068c386d6f92d9727dab6622c3469ef29ff76baf199e4279a84e2db3b",
+        "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/0e4cb80068c386d6f92d9727dab6622c3469ef29ff76baf199e4279a84e2db3b.rnx.gz",
+        "source": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/362/BRDM00DLR_S_20263620000_01D_MN.rnx.gz",
+        "retrieved_at": "2026-12-29T15:29:06.257974+00:00",
         "http_status": 200,
-        "http_etag": "\"1b7fe-663a78a55e628\"",
-        "server_last_modified": "Mon, 28 Dec 2026 01:24:51 GMT",
-        "first_received_at": "2026-12-28T17:17:51.926531+00:00"
+        "http_etag": "\"14a0e5-663bcfa293c0c\"",
+        "server_last_modified": "Tue, 29 Dec 2026 02:59:22 GMT",
+        "first_received_at": "2026-12-29T15:29:06.256759+00:00"
       },
       "gp": [
         {
@@ -259,55 +458,51 @@
           "retrieved_at": "2026-11-08T11:17:52.509265+00:00"
         },
         {
-          "sha256": "2e6e268d51c2e73e68f4e8929dabebff50740db8b9e5e6ebf9200608cb946d2b",
-          "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/2e6e268d51c2e73e68f4e8929dabebff50740db8b9e5e6ebf9200608cb946d2b.omm.json",
+          "sha256": "59ec9cccd1477191530c3e55f4ad641694120a24fb332f0f3ae17ed27bd53919",
+          "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/59ec9cccd1477191530c3e55f4ad641694120a24fb332f0f3ae17ed27bd53919.omm.json",
           "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=irnss&FORMAT=json",
-          "retrieved_at": "2026-12-28T06:14:02.002547+00:00",
+          "retrieved_at": "2026-12-29T15:29:01.815441+00:00",
           "http_status": 200,
           "http_etag": null,
           "server_last_modified": null,
-          "first_received_at": "2026-12-28T06:14:02.002259+00:00"
-        },
-        {
-          "sha256": "65c56c0ae4ba5675607556b4c60e9e549c061871d5668c5096b28fe14a147d6a",
-          "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/65c56c0ae4ba5675607556b4c60e9e549c061871d5668c5096b28fe14a147d6a.omm.json",
-          "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=irnss&FORMAT=json",
-          "retrieved_at": "2026-12-27T21:27:45.047563+00:00",
-          "http_status": 200,
-          "http_etag": null,
-          "server_last_modified": null,
-          "first_received_at": "2026-12-27T21:27:45.047282+00:00"
+          "first_received_at": "2026-12-29T15:29:01.815164+00:00"
         }
       ],
       "eop": {
         "sha256": "71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d",
         "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d.iers",
         "source": "https://datacenter.iers.org/data/9/finals2000A.all",
-        "retrieved_at": "2026-12-27T21:27:49.739961+00:00",
-        "http_status": 304,
+        "retrieved_at": "2026-12-29T15:29:12.084346+00:00",
+        "http_status": 200,
         "http_etag": null,
         "server_last_modified": "Thu, 24 Dec 2026 17:54:12 GMT",
-        "first_received_at": "2026-12-27T21:27:49.735960+00:00",
-        "validated_at": "2026-12-28T17:17:53.261169+00:00",
-        "not_modified": true
+        "first_received_at": "2026-12-29T15:29:12.081440+00:00"
       },
       "leaps": {
         "sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
         "path": "/home/runner/work/NavIC-Orbit-Consistency/NavIC-Orbit-Consistency/data/raw/6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7.leaps",
         "source": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat",
-        "retrieved_at": "2026-12-27T21:27:50.238190+00:00",
-        "http_status": 304,
+        "retrieved_at": "2026-12-29T15:29:12.590245+00:00",
+        "http_status": 200,
         "http_etag": "\"548-655ec8d416c41\"",
         "server_last_modified": "Mon, 06 Jul 2026 07:52:10 GMT",
-        "first_received_at": "2026-12-27T21:27:50.237924+00:00",
-        "validated_at": "2026-12-28T17:17:54.002373+00:00",
-        "not_modified": true
+        "first_received_at": "2026-12-29T15:29:12.589969+00:00"
       },
       "acquisition_attempts": [
         {
-          "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/361/BRDC00IGS_R_20263610000_01D_MN.rnx.gz",
+          "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/362/BRDC00IGS_R_20263620000_01D_MN.rnx.gz",
+          "accepted": false,
+          "error": "File has no supported nonempty NavIC I LNAV records"
+        },
+        {
+          "url": "https://cddis.nasa.gov/archive/gnss/data/daily/2026/brdc/BRDC00IGS_R_20263620000_01D_MN.rnx.gz",
+          "accepted": false,
+          "error": "Not a gzipped file (b'<!')"
+        },
+        {
+          "url": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/2026/362/BRDM00DLR_S_20263620000_01D_MN.rnx.gz",
           "accepted": true,
-          "navic_records": 16
+          "navic_records": 141
         }
       ],
       "gps_validation": {
@@ -443,46 +638,72 @@
       "version": 3.04,
       "leap_seconds": 18,
       "time_corrections": {
-        "GPUT": [
-          9.3132257462e-10,
-          7.993605777e-15,
-          147456,
+        "GAGP": [
+          8.2945916802e-09,
+          9.325873407e-15,
+          172800,
+          2451
+        ],
+        "GAUT": [
+          1.8626451492e-09,
+          -8.881784197e-16,
+          86400,
+          2451
+        ],
+        "GLGP": [
+          -2.7939677238e-09,
+          0.0,
+          172800,
           2451
         ],
         "GLUT": [
+          2.3283064365e-09,
           0.0,
-          0.0,
-          0,
-          0
-        ],
-        "GAUT": [
-          9.3132257462e-10,
-          -8.881784197e-16,
-          518400,
-          2450
-        ],
-        "GAGP": [
-          7.8580342233e-09,
-          1.065814104e-14,
-          0,
+          172800,
           2451
         ],
-        "BDUT": [
+        "GPUT": [
+          -9.3132257462e-10,
+          2.664535259e-15,
+          405504,
+          2451
+        ],
+        "IRGA": [
+          -9.6624717116e-09,
+          4.440892099e-16,
+          171600,
+          2451
+        ],
+        "IRGL": [
+          -3.4924596548e-10,
+          -2.486899575e-14,
+          171600,
+          2451
+        ],
+        "IRGP": [
+          1.021544449e-08,
+          -4.440892099e-16,
+          171600,
+          2451
+        ],
+        "IRUT": [
+          -6.752088666e-09,
           0.0,
-          0.0,
-          604385,
-          1094
+          171600,
+          2451
         ],
         "QZUT": [
-          -4.6566128731e-09,
           0.0,
-          8192,
-          2425
+          0.0,
+          356352,
+          2451
         ]
       },
       "notes": [],
       "satellites_present": [
-        "I02"
+        "I02",
+        "I09",
+        "I10"
       ]
     },
     "sp3": null,
@@ -845,10 +1066,10 @@
         }
       }
     },
-    "train_start_utc": "2026-12-27T00:00:00.000Z",
-    "train_end_exclusive_utc": "2026-12-27T18:00:00.000Z",
-    "validation_start_utc": "2026-12-27T18:00:00.000Z",
-    "validation_end_exclusive_utc": "2026-12-28T00:00:00.000Z",
+    "train_start_utc": "2026-12-28T00:00:00.000Z",
+    "train_end_exclusive_utc": "2026-12-28T18:00:00.000Z",
+    "validation_start_utc": "2026-12-28T18:00:00.000Z",
+    "validation_end_exclusive_utc": "2026-12-29T00:00:00.000Z",
     "initialization": "broadcast TEME position/velocity from training arc; GP used for catalogue metadata only",
     "satellites": [
       {
@@ -858,19 +1079,59 @@
         "orbit_class": "IGSO",
         "status": "Rejected",
         "reasons": [
-          "identity_geometry_unconfirmed",
-          "insufficient_fit_coverage",
-          "insufficient_holdout_coverage"
+          "identity_geometry_unconfirmed"
         ],
         "fit": null,
         "holdout": null,
-        "fit_coverage_percent": 43.05555555555556,
-        "holdout_coverage_percent": 0.0,
-        "fit_epochs": 93,
-        "holdout_epochs": 0,
-        "input_gap_flags": {
-          "broadcast_gap": 195
-        },
+        "fit_coverage_percent": 100.0,
+        "holdout_coverage_percent": 100.0,
+        "fit_epochs": 216,
+        "holdout_epochs": 72,
+        "input_gap_flags": {},
+        "thresholds": {
+          "fit_rms_km": 1,
+          "validation_rms_km": 5,
+          "validation_max_km": 10
+        }
+      },
+      {
+        "prn": "I09",
+        "norad_id": 43286,
+        "name": "IRNSS-1I",
+        "orbit_class": "IGSO",
+        "status": "Rejected",
+        "reasons": [
+          "identity_geometry_unconfirmed"
+        ],
+        "fit": null,
+        "holdout": null,
+        "fit_coverage_percent": 100.0,
+        "holdout_coverage_percent": 100.0,
+        "fit_epochs": 216,
+        "holdout_epochs": 72,
+        "input_gap_flags": {},
+        "thresholds": {
+          "fit_rms_km": 1,
+          "validation_rms_km": 5,
+          "validation_max_km": 10
+        }
+      },
+      {
+        "prn": "I10",
+        "norad_id": 56759,
+        "name": "NVS-01 (IRNSS-1J)",
+        "orbit_class": "GEO",
+        "status": "Rejected",
+        "reasons": [
+          "identity_geometry_unconfirmed"
+        ],
+        "fit": null,
+        "holdout": null,
+        "fit_coverage_percent": 100.0,
+        "holdout_coverage_percent": 100.0,
+        "fit_epochs": 216,
+        "holdout_epochs": 72,
+        "input_gap_flags": {},
         "thresholds": {
           "fit_rms_km": 1,
           "validation_rms_km": 5,
@@ -879,7 +1140,7 @@
       }
     ],
     "accepted_count": 0,
-    "rejected_count": 1,
+    "rejected_count": 3,
     "limitations": [
       "Experimental engineering thresholds are not calibrated accuracy limits.",
       "Holdout epochs are later and excluded from the optimization; both arcs still share broadcast system/model biases.",
@@ -888,7 +1149,7 @@
       "Published elements reproduce a broadcast trajectory; they are not independent truth or CelesTrak products."
     ],
     "input_hashes": {
-      "rinex": "74775fa7f848048437bfea56f3225c4c8b08cfe8d2da2dd70ab1c87b7c6ef6ab",
+      "rinex": "0e4cb80068c386d6f92d9727dab6622c3469ef29ff76baf199e4279a84e2db3b",
       "eop": "71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d",
       "leaps": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7"
     },
