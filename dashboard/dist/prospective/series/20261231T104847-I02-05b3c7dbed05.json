@@ -1,0 +1,436 @@
+{
+  "issue": {
+    "code_sha256": "c81e9c02a36c7828da1ef67f09299cb78fc83af6fab957453c4fda31c2ec6b53",
+    "config": {
+      "broadcast_max_age_seconds": 7200,
+      "broadcast_window_basis": "Conservative analysis cutoff based on ISRO SPS ICD v1.1 section 6.2.1.3 nominal 2-hour update cadence; this is NOT an ICD fit-interval guarantee.",
+      "current_acquisition": {
+        "benchmark_holdout_hours": 1,
+        "benchmark_stale_delay_hours": 6,
+        "benchmark_step_seconds": 300,
+        "benchmark_train_hours": 6,
+        "directory": "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/{year}/{doy}/",
+        "max_nfev": 400,
+        "minimum_holdout_coverage": 0.8,
+        "minimum_train_coverage": 0.8,
+        "minimum_usable_satellites": 1
+      },
+      "eop_url": "https://datacenter.iers.org/data/9/finals2000A.all",
+      "generator": {
+        "enabled": true,
+        "max_nfev": 400,
+        "min_train_coverage": 0.8,
+        "min_train_span_hours": 12,
+        "min_validation_coverage": 0.8,
+        "min_validation_span_hours": 4,
+        "sample_seconds": 300,
+        "threshold_calibration": "provisional engineering gates; no absolute accuracy claim",
+        "thresholds": {
+          "GEO": {
+            "fit_rms_km": 1,
+            "validation_max_km": 10,
+            "validation_rms_km": 5
+          },
+          "IGSO": {
+            "fit_rms_km": 1,
+            "validation_max_km": 10,
+            "validation_rms_km": 5
+          }
+        },
+        "train_hours": 18
+      },
+      "geo_inclination_limit_deg": 5,
+      "gp_allow_future": false,
+      "gp_max_age_hours": 48,
+      "gp_url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=irnss&FORMAT=json",
+      "gps_validation_path": "validation/gps-2026-11-07.json",
+      "identity_catalogue": {
+        "I02": {
+          "name": "IRNSS-1B",
+          "norad_id": 39635,
+          "object_id": "2014-017A",
+          "orbit_class": "IGSO",
+          "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+        },
+        "I09": {
+          "name": "IRNSS-1I",
+          "norad_id": 43286,
+          "object_id": "2018-035A",
+          "orbit_class": "IGSO",
+          "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+        },
+        "I10": {
+          "name": "NVS-01 (IRNSS-1J)",
+          "norad_id": 56759,
+          "object_id": "2023-076A",
+          "orbit_class": "GEO",
+          "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+        },
+        "I11": {
+          "name": "NVS-03 (IRNSS-1L)",
+          "norad_id": 101228,
+          "orbit_class": "IGSO",
+          "provenance": "PRN/NORAD mapping supplied by user on 2026-11-08; NVS-03 October 2026 launch corroborated by ISRO https://www.isro.gov.in/Mission_GSLVF18.html"
+        }
+      },
+      "identity_margin_km": 500,
+      "identity_max_km": 50,
+      "leaps_url": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat",
+      "prospective": {
+        "age_bins_hours": [
+          0,
+          1,
+          3,
+          6,
+          12,
+          24,
+          48
+        ],
+        "horizon_hours": 48,
+        "issue_interval_minutes": 30,
+        "model_versions": [
+          "v1-position-6h",
+          "v2-message-state"
+        ],
+        "reference_wait_hours": 3,
+        "step_seconds": 300
+      },
+      "sources": [
+        "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/{year}/{doy}/BRDC00IGS_R_{year}{doy}0000_01D_MN.rnx.gz",
+        "https://cddis.nasa.gov/archive/gnss/data/daily/{year}/brdc/BRDC00IGS_R_{year}{doy}0000_01D_MN.rnx.gz",
+        "https://igs.bkg.bund.de/root_ftp/IGS/BRDC/{year}/{doy}/BRDM00DLR_S_{year}{doy}0000_01D_MN.rnx.gz",
+        "https://isdc-data.gfz.de/gnss/data/daily/{year}/{doy}/BRDM00DLR_S_{year}{doy}0000_01D_MN.rnx.gz"
+      ],
+      "step_seconds": 60,
+      "threshold_calibration": "provisional; baseline calibration required",
+      "thresholds": {
+        "GEO": {
+          "jump_km": 3,
+          "max_km": 15,
+          "rms_km": 5
+        },
+        "IGSO": {
+          "jump_km": 5,
+          "max_km": 20,
+          "rms_km": 8
+        }
+      }
+    },
+    "fit": {
+      "coverage_percent": 100.0,
+      "epoch_utc": "2026-12-31T10:48:47.205Z",
+      "fit": {
+        "epochs": 72,
+        "max_km": 0.22910878819466454,
+        "max_utc": "2026-12-31T10:43:47.205Z",
+        "mean_km": 0.0984266793238396,
+        "rms_km": 0.1116599707157784
+      },
+      "optimizer": {
+        "bstar_fixed": 0,
+        "cost_km2": 0.44884616616894574,
+        "initial_rms_km": 37.69078766424859,
+        "jacobian_condition": 24.34060979652535,
+        "jacobian_rank": 6,
+        "mean_motion_derivatives_fixed": [
+          0,
+          0
+        ],
+        "message": "`xtol` termination condition is satisfied.",
+        "nfev": 5,
+        "optimality": 0.012154690753556756,
+        "parameterization": "lambda, e*cos(varpi), e*sin(varpi), tan(i/2)*cos(node), tan(i/2)*sin(node), log(n_rev_day)",
+        "parameters": [
+          5.5335069367411265,
+          0.00096008770030943,
+          0.0015033014773489517,
+          -0.1408719881000324,
+          -0.21699041235067232,
+          0.002727651910672278
+        ],
+        "residual_components": 216,
+        "sgp4_branch": "d",
+        "success": true,
+        "velocity_scale_seconds": 0,
+        "weighted_position_fit": false
+      },
+      "status": "fitted",
+      "train_end_exclusive_utc": "2026-12-31T10:48:47.205Z",
+      "train_start_utc": "2026-12-31T04:48:47.205Z"
+    },
+    "frozen_gp": null,
+    "identity": {
+      "name": "IRNSS-1B",
+      "norad_id": 39635,
+      "object_id": "2014-017A",
+      "orbit_class": "IGSO",
+      "prn": "I02",
+      "provenance": "Geometric mapping confirmed in archived 2026-11-07 comparison; current GP agreement is not assumed for the freshness experiment."
+    },
+    "issue_id": "20261231T104847-I02-05b3c7dbed05",
+    "issued_at": "2026-12-31T10:48:47.435460Z",
+    "model_epoch_utc": "2026-12-31T10:48:47.205242Z",
+    "model_version": "v1-position-6h",
+    "omm": {
+      "ARG_OF_PERICENTER": 180.42751963495428,
+      "BSTAR": 0.0,
+      "CENTER_NAME": "EARTH",
+      "CLASSIFICATION_TYPE": "U",
+      "COMMENT": "Experimental prospective NAVIC-BROADCAST-FIT v1-position-6h. Frozen at actual issuance; not CelesTrak SupGP or an absolute accuracy product. REV_AT_EPOCH=0 unspecified.",
+      "ECCENTRICITY": 0.0017837274803301625,
+      "ELEMENT_SET_NO": 1,
+      "EPHEMERIS_TYPE": 0,
+      "EPOCH": "2026-12-31T10:48:47.205242",
+      "INCLINATION": 29.00969594178213,
+      "MEAN_ANOMALY": 259.6110436066494,
+      "MEAN_ELEMENT_THEORY": "SGP4",
+      "MEAN_MOTION": 1.0027313753377798,
+      "MEAN_MOTION_DDOT": 0.0,
+      "MEAN_MOTION_DOT": 0.0,
+      "NORAD_CAT_ID": 39635,
+      "OBJECT_ID": "2014-017A",
+      "OBJECT_NAME": "IRNSS-1B",
+      "RA_OF_ASC_NODE": 237.00803014002747,
+      "REF_FRAME": "TEME",
+      "REV_AT_EPOCH": 0,
+      "TIME_SYSTEM": "UTC"
+    },
+    "omm_sha256": "05b3c7dbed0564ee17f7e5586ffb57cbd438ac1dc708b8ccf4230bedbe745108",
+    "orientation": {
+      "eop": {
+        "sha256": "71d2f74e5e987a245b6bf3af9444b7fc21d158c7f44d20127d3ab4f8a7d8af5d",
+        "source": "https://datacenter.iers.org/data/9/finals2000A.all"
+      },
+      "leaps": {
+        "sha256": "6cb6f5d4b819f2e568e25db4b0b26d89dedf031fdffb18bc94d40f4e94e268d7",
+        "source": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat"
+      }
+    },
+    "policy": {
+      "age_bins_hours": [
+        0,
+        1,
+        3,
+        6,
+        12,
+        24,
+        48
+      ],
+      "horizon_hours": 48,
+      "issue_interval_minutes": 30,
+      "minimum_reference_coverage": 0.8,
+      "model_versions": [
+        "v1-position-6h",
+        "v2-message-state"
+      ],
+      "reference_wait_hours": 3,
+      "step_seconds": 300
+    },
+    "prn": "I02",
+    "schema_version": "1.1.0",
+    "slot": 999285,
+    "software": {
+      "astropy": "7.2.0",
+      "numpy": "2.2.6",
+      "pyerfa": "2.0.1.5",
+      "requests": "2.32.3",
+      "scipy": "1.15.2",
+      "sgp4": "2.24"
+    },
+    "training_record_ids": [
+      "158e58bcda7bd8bbc6ef4e9336d959bf81dfd1c577fe8ec95987c792ee24cbba",
+      "27fa06593146bb26818d8ca0e1746d7927d8c1dff6b53726dde91234a2a7ef01",
+      "2d71a3d3fd6f6e8dafb535c804af3cb3d47a420e89dddc6ece381d799462683f",
+      "2e20040b7e81625b08112d9a2b9b27e21b7c511f18180fa95e4085511df52cc7",
+      "31d0b86a5875cf20b94b7fc1a0bc346e915ea34b43310a9a544642bf494ccbf1",
+      "39242662fcd6f39b58dee2988ca9f14cc6d3244d0a03c5a8471557c6fc902b28",
+      "3f228b320151078488a8b803560d9c8e6d1b1b0bba867011b55a73bf403d4993",
+      "47896eb59c03b7fea1a9972a2c7b2f3776afe3a0176a43815d49fa541a2bef7b",
+      "512c2b8c4656ae7878d605870aa0a06ab659331900f2962b0cc3ba89ab22a568",
+      "52a27badccb25cb797546abaf4fcb975e5763fa658645d654643f45a6ff7a8cd",
+      "535847700ead9ded159fc08ca641194bc433a11637dda943d351657a8f14e988",
+      "58793b8024e7b3da01e4d7a627c3e7a6df407635b98eba00e50b75e7b0f6b335",
+      "5af36d0f507f69367e29fe08f11979c2d340b055cd5344f1b303a768805b5460",
+      "5df6fd8d4bab0185031507a276f1a1ac7022e5fb8ac7598cf9282a693ecdecc2",
+      "7deaa243b4681a688023d5f500eada4d49147c7da1e7247841536c1295daf737",
+      "86409e2cfacf043e3cab29fdb314e7b645b301b968dca3c8319231b7962bbbd2",
+      "87860e5b2ef3a992d96a6e2ed3b7225bb1df534decb724ff982aad56828f09ab",
+      "89288194be2b3e088729fc470facfb0fda04b0c66acd975179e994057985c7d1",
+      "8a6b93ef652dcfcf33603548e5f4df2dd042077e18928b545b21766b6b689077",
+      "96d6ad791019491f5c9e26d52f1ae18f9b3ca2dbf0ebedb71ea085d61ca9908c",
+      "9da6c035e441a7ee16d7a3da07f55e0524ac6c2c17743e095eee3f624b424df1",
+      "b777fcfb06fefa1bf016d20611ea22a5575d991a1e14d19d4fd0906f7ac11450",
+      "b921ebc0728f52dafd77e3ed7f152ee69c38412c08c4a075d201daeca9465052",
+      "c17494442aa3f4274758c1091cd49d36db503a34d2a5a408b276842d29dd5934",
+      "cbc6e3ae2b746dfa9948c18a5a705388a0fe7d5d1b7f879ba1c60e871f231857",
+      "d7a11c5ca45c8cdc2aa6414816f5524d525ac1be0282eece0e024c3580018901",
+      "d8edfc9b53adbacd6f7a2901d2ae1d1146ae4d38c20afadd9f118894b99f3f0c",
+      "d9e97f6ed130471d0ac0ccd3f8178423913ce2ef913b18748abc163583f14031",
+      "e1c7fddb1c70e791295325977aa4b9c5b59e9293e3693bb0a1526dfdaf7bb738",
+      "e4fb452b9143251366909c4cb8619447199e9d145def8651e39fc61c637a7b85",
+      "f294f7c5775c0186dd7a54470a6beac8996e067ecab48b95b2b0a9959fdb7f68",
+      "fbafc96c189da7d682929ec7e21b1b5b965fc740d7855d1de04337d6f2d87902",
+      "fd3cbb1e93f5ad9c48e35f25798d067e3ff5f579b766416f45b05e1b2f07698c"
+    ],
+    "training_snapshot_sha256": "5c3efaf1870ad8d3c9bbdf96b014e73e810019a6afb5cdd1b6d3d3599114a5fd"
+  },
+  "summary": {
+    "issue_id": "20261231T104847-I02-05b3c7dbed05",
+    "model_version": "v1-position-6h",
+    "prn": "I02",
+    "name": "IRNSS-1B",
+    "issued_at": "2026-12-31T10:48:47.435460Z",
+    "model_epoch_utc": "2026-12-31T10:48:47.205242Z",
+    "status": "Waiting",
+    "reasons": [],
+    "expected_due_epochs": 0,
+    "pending_epochs": 0,
+    "reference_coverage_percent": null,
+    "recorded_epochs": 0,
+    "reference_epochs": 0,
+    "ours": null,
+    "frozen_pair": {
+      "common_epochs": 0,
+      "ours": null,
+      "baseline": null,
+      "rms_reduction_percent": null,
+      "lower_separation_percent": null
+    },
+    "latest_pair": {
+      "common_epochs": 0,
+      "ours": null,
+      "baseline": null,
+      "rms_reduction_percent": null,
+      "lower_separation_percent": null
+    },
+    "age_bins": [
+      {
+        "start_hours": 0,
+        "end_hours": 1,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      },
+      {
+        "start_hours": 1,
+        "end_hours": 3,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      },
+      {
+        "start_hours": 3,
+        "end_hours": 6,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      },
+      {
+        "start_hours": 6,
+        "end_hours": 12,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      },
+      {
+        "start_hours": 12,
+        "end_hours": 24,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      },
+      {
+        "start_hours": 24,
+        "end_hours": 48,
+        "recorded_epochs": 0,
+        "reference_epochs": 0,
+        "ours": null,
+        "frozen_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        },
+        "latest_pair": {
+          "common_epochs": 0,
+          "ours": null,
+          "baseline": null,
+          "rms_reduction_percent": null,
+          "lower_separation_percent": null
+        }
+      }
+    ]
+  },
+  "rows": []
+}
