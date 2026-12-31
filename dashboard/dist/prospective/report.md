@@ -1,6 +1,6 @@
 # Prospective NavIC SGP4 validation
 
-Updated 2026-12-30T22:30:44.372348Z. 714 immutable issued models across 3 satellites.
+Updated 2026-12-31T03:06:54.208809Z. 714 immutable issued models across 3 satellites.
 
 Broadcast consistency, not absolute accuracy. No prospective scores are backfilled from retrospective experiments. Reference messages must first arrive after issue, have toc after issue and no later than the checked epoch, and cannot be training records. Frozen GP was available at issuance. Latest GP means latest received by each checked epoch; future snapshots are excluded. Statistics pool forecast-epoch pairs. Overlapping forecasts share reference epochs and are not independent observations. Waiting means future messages have not supplied a score yet. Missing references finalize after the configured wait; first scores are immutable. Issue times, model epochs and prediction ages are distinct. Stored OMMs never refit. GEO/IGSO thresholds are provisional. V1 is the six-hour position-fit control. V2 is an experimental latest-message position-and-motion fit; forward targets come only from the already-received message. Dashboard statistics are separated by version. Replay results are not prospective evidence.
 
@@ -27,9 +27,9 @@ Both baseline comparisons use identical matched epochs within each comparison, w
 | I02 | v1-position-6h | 2026-12-29T03:42:42.691720Z | Tracking | 294 | 2.9253 | 0 | 0 |
 | I02 | v2-message-state | 2026-12-29T03:42:42.930784Z | Tracking | 294 | 1.7543 | 0 | 0 |
 | I10 | v1-position-6h | 2026-12-28T20:49:22.330376Z | Review | 384 | 14.8547 | 384 | 384 |
-| I09 | v1-position-6h | 2026-12-28T20:49:22.085138Z | Tracking | 360 | 2.7968 | 360 | 360 |
-| I09 | v2-message-state | 2026-12-28T20:49:22.235318Z | Tracking | 360 | 5.2536 | 360 | 360 |
-| I02 | v2-message-state | 2026-12-28T20:49:21.985569Z | Tracking | 342 | 7.3584 | 0 | 0 |
+| I09 | v1-position-6h | 2026-12-28T20:49:22.085138Z | Review | 360 | 2.7968 | 360 | 360 |
+| I09 | v2-message-state | 2026-12-28T20:49:22.235318Z | Review | 360 | 5.2536 | 360 | 360 |
+| I02 | v2-message-state | 2026-12-28T20:49:21.985569Z | Review | 342 | 7.3584 | 0 | 0 |
 | I02 | v1-position-6h | 2026-12-28T20:49:21.810287Z | Review | 342 | 8.0321 | 0 | 0 |
 | I10 | v2-message-state | 2026-12-28T09:46:39.970230Z | Review | 430 | 12.5322 | 430 | 430 |
 | I10 | v1-position-6h | 2026-12-28T09:46:39.856998Z | Review | 430 | 21.7729 | 430 | 430 |
